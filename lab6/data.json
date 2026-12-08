@@ -1,0 +1,3783 @@
+[
+  {
+    "id": "class-barbarian",
+    "category": "classes",
+    "title": "Варвар (Barbarian)",
+    "content": "Варвар — клас, орієнтований на ближній бій, фізичну силу та витривалість. Основна характеристика — Сила (Strength). Додаткова характеристика — Статура (Constitution). Варвари використовують лють (Rage), яка посилює їхні бойові можливості та витривалість.",
+    "tags": [
+      "варвар",
+      "barbarian",
+      "сила",
+      "статура",
+      "лють",
+      "rage",
+      "constitution"
+    ],
+    "source": "BG3 Wiki",
+    "sourceUrl": "https://bg3.wiki/wiki/Barbarian",
+    "gameVersion": "Patch 8"
+  },
+  {
+    "id": "class-bard",
+    "category": "classes",
+    "title": "Бард (Bard)",
+    "content": "Бард — клас, який використовує музику, магію та харизму. Основна характеристика — Харизма (Charisma). Додаткова характеристика — Спритність (Dexterity). Барди можуть використовувати заклинання, надихати союзників і володіють широким набором навичок.",
+    "tags": [
+      "бард",
+      "bard",
+      "харизма",
+      "спритність",
+      "натхнення"
+    ],
+    "source": "BG3 Wiki",
+    "sourceUrl": "https://bg3.wiki/wiki/Bard",
+    "gameVersion": "Patch 8"
+  },
+  {
+    "id": "class-cleric",
+    "category": "classes",
+    "title": "Жрець (Cleric)",
+    "content": "Жрець — клас, який отримує магічні здібності від божества. Основна характеристика — Мудрість (Wisdom). Додаткова характеристика — Статура (Constitution). Жрець може лікувати союзників, підтримувати групу та використовувати бойові й атакувальні заклинання.",
+    "tags": [
+      "жрець",
+      "cleric",
+      "мудрість",
+      "статура",
+      "лікування",
+      "божество",
+      "constitution"
+    ],
+    "source": "BG3 Wiki",
+    "sourceUrl": "https://bg3.wiki/wiki/Cleric",
+    "gameVersion": "Patch 8"
+  },
+  {
+    "id": "class-druid",
+    "category": "classes",
+    "title": "Друїд (Druid)",
+    "content": "Друїд — клас, який використовує сили природи та магію. Основна характеристика — Мудрість (Wisdom). Додаткова характеристика — Статура (Constitution). Друїди можуть використовувати природні заклинання, лікування та здатність Перевтілення (Wild Shape).",
+    "tags": [
+      "друїд",
+      "druid",
+      "мудрість",
+      "статура",
+      "природа",
+      "wild shape",
+      "constitution"
+    ],
+    "source": "BG3 Wiki",
+    "sourceUrl": "https://bg3.wiki/wiki/Druid",
+    "gameVersion": "Patch 8"
+  },
+  {
+    "id": "class-fighter",
+    "category": "classes",
+    "title": "Воїн (Fighter)",
+    "content": "Воїн — універсальний бойовий клас, який спеціалізується на використанні зброї та обладунків. Основна характеристика зазвичай Сила (Strength) для ближнього бою або Спритність (Dexterity) для зброї, що використовує спритність. Додаткова характеристика — Статура (Constitution).",
+    "tags": [
+      "воїн",
+      "fighter",
+      "сила",
+      "спритність",
+      "статура",
+      "зброя",
+      "constitution"
+    ],
+    "source": "BG3 Wiki",
+    "sourceUrl": "https://bg3.wiki/wiki/Fighter",
+    "gameVersion": "Patch 8"
+  },
+  {
+    "id": "class-monk",
+    "category": "classes",
+    "title": "Монах (Monk)",
+    "content": "Монах — клас, який використовує бойові мистецтва, швидкість і внутрішню енергію. Основна характеристика — Спритність (Dexterity). Додаткова характеристика — Мудрість (Wisdom). Монахи можуть ефективно битися без зброї та використовувати особливі здібності, що витрачають очки ки.",
+    "tags": [
+      "монах",
+      "monk",
+      "спритність",
+      "мудрість",
+      "бойові мистецтва",
+      "ки"
+    ],
+    "source": "BG3 Wiki",
+    "sourceUrl": "https://bg3.wiki/wiki/Monk",
+    "gameVersion": "Patch 8"
+  },
+  {
+    "id": "class-paladin",
+    "category": "classes",
+    "title": "Паладин (Paladin)",
+    "content": "Паладин — бойовий клас, який поєднує володіння зброєю, захист і божественну магію. Основна характеристика — Сила (Strength). Додаткова характеристика — Харизма (Charisma). Паладини використовують клятви, можуть лікувати союзників і завдавати додаткової шкоди за допомогою Божественної карності (Divine Smite).",
+    "tags": [
+      "паладин",
+      "paladin",
+      "сила",
+      "харизма",
+      "клятва",
+      "divine smite"
+    ],
+    "source": "BG3 Wiki",
+    "sourceUrl": "https://bg3.wiki/wiki/Paladin",
+    "gameVersion": "Patch 8"
+  },
+  {
+    "id": "class-ranger",
+    "category": "classes",
+    "title": "Слідопит (Ranger)",
+    "content": "Слідопит — клас, орієнтований на дослідження світу, виживання та бойові навички. Основна характеристика — Спритність (Dexterity). Додаткова характеристика — Мудрість (Wisdom). Слідопити ефективно використовують луки, арбалети та зброю ближнього бою, а також мають доступ до природної магії.",
+    "tags": [
+      "слідопит",
+      "ranger",
+      "спритність",
+      "мудрість",
+      "лук",
+      "виживання"
+    ],
+    "source": "BG3 Wiki",
+    "sourceUrl": "https://bg3.wiki/wiki/Ranger",
+    "gameVersion": "Patch 8"
+  },
+  {
+    "id": "class-rogue",
+    "category": "classes",
+    "title": "Плут (Rogue)",
+    "content": "Плут — клас, орієнтований на спритність, прихованість і точні атаки. Основна характеристика — Спритність (Dexterity). Додаткова характеристика — Статура (Constitution). Плути використовують приховані атаки (Sneak Attack), володіють великою кількістю навичок і можуть ефективно діяти непомітно.",
+    "tags": [
+      "плут",
+      "rogue",
+      "спритність",
+      "статура",
+      "прихованість",
+      "sneak attack",
+      "constitution"
+    ],
+    "source": "BG3 Wiki",
+    "sourceUrl": "https://bg3.wiki/wiki/Rogue",
+    "gameVersion": "Patch 8"
+  },
+  {
+    "id": "class-sorcerer",
+    "category": "classes",
+    "title": "Чародій (Sorcerer)",
+    "content": "Чародій — магічний клас, сила якого походить від вродженого магічного джерела. Основна характеристика — Харизма (Charisma). Додаткова характеристика — Статура (Constitution). Чародії використовують очки чарівництва та Метамагію (Metamagic), щоб змінювати властивості своїх заклинань.",
+    "tags": [
+      "чародій",
+      "sorcerer",
+      "харизма",
+      "статура",
+      "метамагія",
+      "metamagic",
+      "constitution"
+    ],
+    "source": "BG3 Wiki",
+    "sourceUrl": "https://bg3.wiki/wiki/Sorcerer",
+    "gameVersion": "Patch 8"
+  },
+  {
+    "id": "class-warlock",
+    "category": "classes",
+    "title": "Чаклун (Warlock)",
+    "content": "Чаклун — магічний клас, який отримує сили завдяки угоді з могутнім покровителем. Основна характеристика — Харизма (Charisma). Додаткова характеристика — Статура (Constitution). Чаклуни мають особливу систему магії, містичні заклики (Eldritch Invocations) та заклинання, які відновлюються після короткого відпочинку.",
+    "tags": [
+      "чаклун",
+      "warlock",
+      "харизма",
+      "статура",
+      "покровитель",
+      "eldritch invocations",
+      "constitution"
+    ],
+    "source": "BG3 Wiki",
+    "sourceUrl": "https://bg3.wiki/wiki/Warlock",
+    "gameVersion": "Patch 8"
+  },
+  {
+    "id": "class-wizard",
+    "category": "classes",
+    "title": "Чарівник (Wizard)",
+    "content": "Чарівник — магічний клас, який здобуває знання та опановує заклинання шляхом навчання. Основна характеристика — Інтелект (Intelligence). Додаткова характеристика — Статура (Constitution). Чарівники можуть вивчати заклинання зі сувоїв і мають широкий вибір магічних здібностей.",
+    "tags": [
+      "чарівник",
+      "wizard",
+      "інтелект",
+      "статура",
+      "заклинання",
+      "сувої",
+      "constitution"
+    ],
+    "source": "BG3 Wiki",
+    "sourceUrl": "https://bg3.wiki/wiki/Wizard",
+    "gameVersion": "Patch 8"
+  },
+  {
+    "id": "subclasses-barbarian",
+    "category": "subclasses",
+    "title": "Підкласи Варвара (Barbarian)",
+    "content": "Варвар обирає підклас на 3 рівні персонажа. Доступні підкласи: Берсерк (Berserker), Серце дикої природи (Wildheart), Дика магія (Wild Magic), Шлях велетня (Path of the Giant).",
+    "tags": [
+      "варвар",
+      "barbarian",
+      "підкласи",
+      "берсерк",
+      "серце дикої природи",
+      "дика магія",
+      "шлях велетня"
+    ],
+    "source": "BG3 Wiki",
+    "sourceUrl": "https://bg3.wiki/wiki/Barbarian",
+    "gameVersion": "Patch 8"
+  },
+  {
+    "id": "subclasses-bard",
+    "category": "subclasses",
+    "title": "Підкласи Барда (Bard)",
+    "content": "Бард обирає підклас на 3 рівні персонажа. Доступні підкласи: Колегія знань (College of Lore), Колегія доблесті (College of Valour), Колегія мечів (College of Swords), Колегія гламуру (College of Glamour).",
+    "tags": [
+      "бард",
+      "bard",
+      "підкласи",
+      "колегія знань",
+      "колегія доблесті",
+      "колегія мечів",
+      "колегія гламуру"
+    ],
+    "source": "BG3 Wiki",
+    "sourceUrl": "https://bg3.wiki/wiki/Bard",
+    "gameVersion": "Patch 8"
+  },
+  {
+    "id": "subclasses-cleric",
+    "category": "subclasses",
+    "title": "Підкласи Жреця (Cleric)",
+    "content": "Жрець обирає підклас на 1 рівні персонажа під час створення персонажа. Доступні підкласи: Домен життя (Life Domain), Домен світла (Light Domain), Домен обману (Trickery Domain), Домен знань (Knowledge Domain), Домен природи (Nature Domain), Домен бурі (Tempest Domain), Домен війни (War Domain), Домен смерті (Death Domain).",
+    "tags": [
+      "жрець",
+      "cleric",
+      "підкласи",
+      "домен життя",
+      "домен світла",
+      "домен обману",
+      "домен знань",
+      "домен природи",
+      "домен бурі",
+      "домен війни",
+      "домен смерті"
+    ],
+    "source": "BG3 Wiki",
+    "sourceUrl": "https://bg3.wiki/wiki/Cleric",
+    "gameVersion": "Patch 8"
+  },
+  {
+    "id": "subclasses-druid",
+    "category": "subclasses",
+    "title": "Підкласи Друїда (Druid)",
+    "content": "Друїд обирає підклас на 2 рівні персонажа. Доступні підкласи: Коло землі (Circle of the Land), Коло місяця (Circle of the Moon), Коло спор (Circle of Spores), Коло зірок (Circle of Stars).",
+    "tags": [
+      "друїд",
+      "druid",
+      "підкласи",
+      "коло землі",
+      "коло місяця",
+      "коло спор",
+      "коло зірок"
+    ],
+    "source": "BG3 Wiki",
+    "sourceUrl": "https://bg3.wiki/wiki/Druid",
+    "gameVersion": "Patch 8"
+  },
+  {
+    "id": "subclasses-fighter",
+    "category": "subclasses",
+    "title": "Підкласи Воїна (Fighter)",
+    "content": "Воїн обирає підклас на 3 рівні персонажа. Доступні підкласи: Майстер бойових мистецтв (Battle Master), Містичний лицар (Eldritch Knight), Чемпіон (Champion), Таємничий стрілець (Arcane Archer).",
+    "tags": [
+      "воїн",
+      "fighter",
+      "підкласи",
+      "майстер бойових мистецтв",
+      "містичний лицар",
+      "чемпіон",
+      "таємничий стрілець"
+    ],
+    "source": "BG3 Wiki",
+    "sourceUrl": "https://bg3.wiki/wiki/Fighter",
+    "gameVersion": "Patch 8"
+  },
+  {
+    "id": "subclasses-monk",
+    "category": "subclasses",
+    "title": "Підкласи Монаха (Monk)",
+    "content": "Монах обирає підклас на 3 рівні персонажа. Доступні підкласи: Шлях відкритої долоні (Way of the Open Hand), Шлях тіні (Way of Shadow), Шлях чотирьох стихій (Way of the Four Elements), Шлях п'яного майстра (Way of the Drunken Master).",
+    "tags": [
+      "монах",
+      "monk",
+      "підкласи",
+      "відкрита долоня",
+      "тінь",
+      "чотири стихії",
+      "п'яний майстер"
+    ],
+    "source": "BG3 Wiki",
+    "sourceUrl": "https://bg3.wiki/wiki/Monk",
+    "gameVersion": "Patch 8"
+  },
+  {
+    "id": "subclasses-paladin",
+    "category": "subclasses",
+    "title": "Підкласи Паладина (Paladin)",
+    "content": "Паладин обирає початкову клятву на 1 рівні персонажа. Доступні клятви: Клятва древніх (Oath of the Ancients), Клятва відданості (Oath of Devotion), Клятва помсти (Oath of Vengeance), Клятва корони (Oath of the Crown). Також існує особливий підклас Клятвопреступник (Oathbreaker), який не обирається під час створення персонажа. Він стає доступним після порушення початкової клятви та взаємодії з Лицарем-Клятвопреступником у таборі.",
+    "tags": [
+      "паладин",
+      "paladin",
+      "підкласи",
+      "клятва древніх",
+      "клятва відданості",
+      "клятва помсти",
+      "клятва корони",
+      "клятвопреступник",
+      "oathbreaker"
+    ],
+    "source": "BG3 Wiki",
+    "sourceUrl": "https://bg3.wiki/wiki/Paladin",
+    "gameVersion": "Patch 8"
+  },
+  {
+    "id": "subclasses-ranger",
+    "category": "subclasses",
+    "title": "Підкласи Слідопита (Ranger)",
+    "content": "Слідопит обирає підклас на 3 рівні персонажа. Доступні підкласи: Мисливець (Hunter), Повелитель звірів (Beast Master), Похмурий мисливець (Gloom Stalker), Повелитель рою (Swarmkeeper).",
+    "tags": [
+      "слідопит",
+      "ranger",
+      "підкласи",
+      "мисливець",
+      "повелитель звірів",
+      "похмурий мисливець",
+      "повелитель рою"
+    ],
+    "source": "BG3 Wiki",
+    "sourceUrl": "https://bg3.wiki/wiki/Ranger",
+    "gameVersion": "Patch 8"
+  },
+  {
+    "id": "subclasses-rogue",
+    "category": "subclasses",
+    "title": "Підкласи Плута (Rogue)",
+    "content": "Плут обирає підклас на 3 рівні персонажа. Доступні підкласи: Таємничий хитрун (Arcane Trickster), Вбивця (Assassin), Злодій (Thief), Дуеліант (Swashbuckler).",
+    "tags": [
+      "плут",
+      "rogue",
+      "підкласи",
+      "таємничий хитрун",
+      "вбивця",
+      "злодій",
+      "дуеліант"
+    ],
+    "source": "BG3 Wiki",
+    "sourceUrl": "https://bg3.wiki/wiki/Rogue",
+    "gameVersion": "Patch 8"
+  },
+  {
+    "id": "subclasses-sorcerer",
+    "category": "subclasses",
+    "title": "Підкласи Чародія (Sorcerer)",
+    "content": "Чародій обирає підклас на 1 рівні персонажа під час створення персонажа. Доступні підкласи: Дика магія (Wild Magic), Драконяча спадщина (Draconic Bloodline), Буревійна магія (Storm Sorcery), Тіньова магія (Shadow Magic).",
+    "tags": [
+      "чародій",
+      "sorcerer",
+      "підкласи",
+      "дика магія",
+      "драконяча спадщина",
+      "буревійна магія",
+      "тіньова магія"
+    ],
+    "source": "BG3 Wiki",
+    "sourceUrl": "https://bg3.wiki/wiki/Sorcerer",
+    "gameVersion": "Patch 8"
+  },
+  {
+    "id": "subclasses-warlock",
+    "category": "subclasses",
+    "title": "Підкласи Чаклуна (Warlock)",
+    "content": "Чаклун обирає покровителя на 1 рівні персонажа під час створення персонажа. Доступні підкласи: Архідиявол (The Fiend), Великий Древній (The Great Old One), Архіфея (The Archfey), Гексблейд (The Hexblade).",
+    "tags": [
+      "чаклун",
+      "warlock",
+      "підкласи",
+      "архідиявол",
+      "великий древній",
+      "архіфея",
+      "гексблейд"
+    ],
+    "source": "BG3 Wiki",
+    "sourceUrl": "https://bg3.wiki/wiki/Warlock",
+    "gameVersion": "Patch 8"
+  },
+  {
+    "id": "subclasses-wizard",
+    "category": "subclasses",
+    "title": "Підкласи Чарівника (Wizard)",
+    "content": "Чарівник обирає підклас на 2 рівні персонажа. Доступні підкласи: Школа відгородження (School of Abjuration), Школа виклику (School of Conjuration), Школа пророкування (School of Divination), Школа зачарування (School of Enchantment), Школа викликання (School of Evocation), Школа некромантії (School of Necromancy), Школа ілюзії (School of Illusion), Школа перетворення (School of Transmutation), Пісня клинка (Bladesinging).",
+    "tags": [
+      "чарівник",
+      "wizard",
+      "підкласи",
+      "відгородження",
+      "виклик",
+      "пророкування",
+      "зачарування",
+      "викликання",
+      "некромантія",
+      "ілюзія",
+      "перетворення",
+      "пісня клинка"
+    ],
+    "source": "BG3 Wiki",
+    "sourceUrl": "https://bg3.wiki/wiki/Wizard",
+    "gameVersion": "Patch 8"
+  },
+  {
+    "id": "ability-strength",
+    "category": "abilities",
+    "title": "Сила (Strength)",
+    "content": "Впливає на фізичну силу персонажа, ефективність атак зброєю, що використовує Силу, стрибки та перенесення ваги.",
+    "tags": [
+      "характеристики",
+      "сила",
+      "strength",
+      "фізичні атаки"
+    ],
+    "source": "BG3 Wiki",
+    "sourceUrl": "https://bg3.wiki/wiki/Strength",
+    "gameVersion": "Patch 8"
+  },
+  {
+    "id": "ability-dexterity",
+    "category": "abilities",
+    "title": "Спритність (Dexterity)",
+    "content": "Впливає на ініціативу, клас броні, перевірки спритності та атаки зброєю, що використовує Спритність. Важлива для прихованості, акробатики та спритності рук.",
+    "tags": [
+      "характеристики",
+      "спритність",
+      "dexterity",
+      "ініціатива",
+      "клас броні"
+    ],
+    "source": "BG3 Wiki",
+    "sourceUrl": "https://bg3.wiki/wiki/Dexterity",
+    "gameVersion": "Patch 8"
+  },
+  {
+    "id": "ability-constitution",
+    "category": "abilities",
+    "title": "Статура (Constitution)",
+    "content": "Впливає на максимальну кількість здоров'я та перевірки концентрації заклять. Важлива для виживання персонажа.",
+    "tags": [
+      "характеристики",
+      "статура",
+      "constitution",
+      "здоров'я",
+      "концентрація"
+    ],
+    "source": "BG3 Wiki",
+    "sourceUrl": "https://bg3.wiki/wiki/Constitution",
+    "gameVersion": "Patch 8"
+  },
+  {
+    "id": "ability-intelligence",
+    "category": "abilities",
+    "title": "Інтелект (Intelligence)",
+    "content": "Впливає на перевірки знань і розслідування, а також є основною характеристикою для заклять Чарівника (Wizard).",
+    "tags": [
+      "характеристики",
+      "інтелект",
+      "intelligence",
+      "чарівник",
+      "wizard"
+    ],
+    "source": "BG3 Wiki",
+    "sourceUrl": "https://bg3.wiki/wiki/Intelligence",
+    "gameVersion": "Patch 8"
+  },
+  {
+    "id": "ability-wisdom",
+    "category": "abilities",
+    "title": "Мудрість (Wisdom)",
+    "content": "Впливає на сприйняття, проникливість і виживання, а також є основною характеристикою для заклять Жерця, Друїда та Слідопита.",
+    "tags": [
+      "характеристики",
+      "мудрість",
+      "wisdom",
+      "жрець",
+      "друїд",
+      "слідопит"
+    ],
+    "source": "BG3 Wiki",
+    "sourceUrl": "https://bg3.wiki/wiki/Wisdom",
+    "gameVersion": "Patch 8"
+  },
+  {
+    "id": "ability-charisma",
+    "category": "abilities",
+    "title": "Харизма (Charisma)",
+    "content": "Впливає на переконання, обман, залякування та виступи. Є основною характеристикою для заклять Барда, Паладина, Чародія та Чаклуна.",
+    "tags": [
+      "характеристики",
+      "харизма",
+      "charisma",
+      "бард",
+      "паладин",
+      "чародій",
+      "чаклун"
+    ],
+    "source": "BG3 Wiki",
+    "sourceUrl": "https://bg3.wiki/wiki/Charisma",
+    "gameVersion": "Patch 8"
+  },
+  {
+    "id": "stats-barbarian",
+    "category": "class-abilities",
+    "title": "Варвар (Barbarian)",
+    "content": "Основна характеристика — Сила. Додаткова — Статура. Сила важлива для фізичних атак, а Статура допомагає персонажу витримувати пошкодження.",
+    "tags": [
+      "варвар",
+      "barbarian",
+      "сила",
+      "статура"
+    ],
+    "source": "BG3 Wiki",
+    "sourceUrl": "https://bg3.wiki/wiki/Barbarian",
+    "gameVersion": "Patch 8"
+  },
+  {
+    "id": "stats-bard",
+    "category": "class-abilities",
+    "title": "Бард (Bard)",
+    "content": "Основна характеристика — Харизма. Додаткова — Спритність. Харизма впливає на закляття та соціальні взаємодії, а Спритність корисна для захисту й атак.",
+    "tags": [
+      "бард",
+      "bard",
+      "харизма",
+      "спритність"
+    ],
+    "source": "BG3 Wiki",
+    "sourceUrl": "https://bg3.wiki/wiki/Bard",
+    "gameVersion": "Patch 8"
+  },
+  {
+    "id": "stats-cleric",
+    "category": "class-abilities",
+    "title": "Жрець (Cleric)",
+    "content": "Основна характеристика — Мудрість. Додаткова — Статура. Мудрість визначає ефективність заклять Жреця, а Статура допомагає підтримувати концентрацію.",
+    "tags": [
+      "жрець",
+      "cleric",
+      "мудрість",
+      "статура"
+    ],
+    "source": "BG3 Wiki",
+    "sourceUrl": "https://bg3.wiki/wiki/Cleric",
+    "gameVersion": "Patch 8"
+  },
+  {
+    "id": "stats-druid",
+    "category": "class-abilities",
+    "title": "Друїд (Druid)",
+    "content": "Основна характеристика — Мудрість. Додаткова — Статура. Мудрість впливає на закляття Друїда, а Статура допомагає підтримувати концентрацію.",
+    "tags": [
+      "друїд",
+      "druid",
+      "мудрість",
+      "статура"
+    ],
+    "source": "BG3 Wiki",
+    "sourceUrl": "https://bg3.wiki/wiki/Druid",
+    "gameVersion": "Patch 8"
+  },
+  {
+    "id": "stats-fighter",
+    "category": "class-abilities",
+    "title": "Воїн (Fighter)",
+    "content": "Основна характеристика залежить від стилю гри: Сила для відповідних фізичних атак або Спритність для білдів, що її використовують. Статура є корисною додатковою характеристикою.",
+    "tags": [
+      "воїн",
+      "fighter",
+      "сила",
+      "спритність",
+      "статура"
+    ],
+    "source": "BG3 Wiki",
+    "sourceUrl": "https://bg3.wiki/wiki/Fighter",
+    "gameVersion": "Patch 8"
+  },
+  {
+    "id": "stats-monk",
+    "category": "class-abilities",
+    "title": "Монах (Monk)",
+    "content": "Основна характеристика — Спритність. Додаткова — Мудрість. Обидві характеристики важливі для типових білдів Монаха та його захисту.",
+    "tags": [
+      "монах",
+      "monk",
+      "спритність",
+      "мудрість"
+    ],
+    "source": "BG3 Wiki",
+    "sourceUrl": "https://bg3.wiki/wiki/Monk",
+    "gameVersion": "Patch 8"
+  },
+  {
+    "id": "stats-paladin",
+    "category": "class-abilities",
+    "title": "Паладин (Paladin)",
+    "content": "Основна характеристика для типового фізичного білду — Сила. Харизма впливає на закляття Паладина та інші класові здібності. Статура також корисна для виживання.",
+    "tags": [
+      "паладин",
+      "paladin",
+      "сила",
+      "харизма",
+      "статура"
+    ],
+    "source": "BG3 Wiki",
+    "sourceUrl": "https://bg3.wiki/wiki/Paladin",
+    "gameVersion": "Patch 8"
+  },
+  {
+    "id": "stats-ranger",
+    "category": "class-abilities",
+    "title": "Слідопит (Ranger)",
+    "content": "Основна характеристика для типового білду — Спритність. Мудрість впливає на закляття Слідопита. Конкретний розподіл залежить від обраного стилю гри.",
+    "tags": [
+      "слідопит",
+      "ranger",
+      "спритність",
+      "мудрість"
+    ],
+    "source": "BG3 Wiki",
+    "sourceUrl": "https://bg3.wiki/wiki/Ranger",
+    "gameVersion": "Patch 8"
+  },
+  {
+    "id": "stats-rogue",
+    "category": "class-abilities",
+    "title": "Плут (Rogue)",
+    "content": "Основна характеристика — Спритність. Вона важлива для атак, прихованості та багатьох навичок Плута. Статура є корисною додатковою характеристикою.",
+    "tags": [
+      "плут",
+      "rogue",
+      "спритність",
+      "статура"
+    ],
+    "source": "BG3 Wiki",
+    "sourceUrl": "https://bg3.wiki/wiki/Rogue",
+    "gameVersion": "Patch 8"
+  },
+  {
+    "id": "stats-sorcerer",
+    "category": "class-abilities",
+    "title": "Чародій (Sorcerer)",
+    "content": "Основна характеристика — Харизма. Додаткова — Статура. Харизма визначає ефективність заклять Чародія. Не плутати з Чарівником (Wizard), основною характеристикою якого є Інтелект.",
+    "tags": [
+      "чародій",
+      "sorcerer",
+      "харизма",
+      "статура"
+    ],
+    "source": "BG3 Wiki",
+    "sourceUrl": "https://bg3.wiki/wiki/Sorcerer",
+    "gameVersion": "Patch 8"
+  },
+  {
+    "id": "stats-warlock",
+    "category": "class-abilities",
+    "title": "Чаклун (Warlock)",
+    "content": "Основна характеристика — Харизма. Додаткова — Статура. Харизма визначає ефективність заклять Чаклуна.",
+    "tags": [
+      "чаклун",
+      "warlock",
+      "харизма",
+      "статура"
+    ],
+    "source": "BG3 Wiki",
+    "sourceUrl": "https://bg3.wiki/wiki/Warlock",
+    "gameVersion": "Patch 8"
+  },
+  {
+    "id": "stats-wizard",
+    "category": "class-abilities",
+    "title": "Чарівник (Wizard)",
+    "content": "Основна характеристика — Інтелект. Додаткова — Статура. Інтелект визначає ефективність заклять Чарівника. Не плутати з Чародієм (Sorcerer), основною характеристикою якого є Харизма.",
+    "tags": [
+      "чарівник",
+      "wizard",
+      "інтелект",
+      "статура"
+    ],
+    "source": "BG3 Wiki",
+    "sourceUrl": "https://bg3.wiki/wiki/Wizard",
+    "gameVersion": "Patch 8"
+  },
+  {
+    "id": "race-human",
+    "category": "races",
+    "title": "Людина (Human)",
+    "content": "Ігрова раса без підрас. Особливість Human Versatility дозволяє отримати додаткову навичку. Людина також має стандартну швидкість пересування 9 м.",
+    "subraces": [],
+    "tags": [
+      "human",
+      "людина",
+      "людська раса"
+    ],
+    "source": "BG3 Wiki",
+    "sourceUrl": "https://bg3.wiki/wiki/Human",
+    "gameVersion": "Patch 8"
+  },
+  {
+    "id": "race-elf",
+    "category": "races",
+    "title": "Ельф (Elf)",
+    "content": "Ельфи мають темний зір на 12 м та Fey Ancestry: перевагу на рятівні кидки проти зачарування й імунітет до магічного сну. Підраси: High Elf та Wood Elf. High Elf отримує один заговор зі списку заклять Чарівника на вибір. Wood Elf має збільшену швидкість пересування 10,5 м та навичку Stealth.",
+    "subraces": [
+      {
+        "name": "High Elf",
+        "name_uk": "Вищий ельф",
+        "features": [
+          "Вибір одного заговору зі списку Чарівника"
+        ]
+      },
+      {
+        "name": "Wood Elf",
+        "name_uk": "Лісовий ельф",
+        "features": [
+          "Швидкість пересування 10,5 м",
+          "Навичка Stealth"
+        ]
+      }
+    ],
+    "tags": [
+      "elf",
+      "ельф",
+      "high elf",
+      "wood elf",
+      "темний зір",
+      "fey ancestry"
+    ],
+    "source": "BG3 Wiki",
+    "sourceUrl": "https://bg3.wiki/wiki/Elf",
+    "gameVersion": "Patch 8"
+  },
+  {
+    "id": "race-drow",
+    "category": "races",
+    "title": "Дроу (Drow)",
+    "content": "Дроу мають Superior Darkvision із дальністю 24 м, Fey Ancestry та расову магію. Dancing Lights доступне з першого рівня, Faerie Fire — з третього, Darkness — з п'ятого. Підраси: Lolth-Sworn Drow та Seldarine Drow. Їхні основні ігрові відмінності пов'язані з діалогами та вибором божества для Жреця.",
+    "subraces": [
+      {
+        "name": "Lolth-Sworn Drow",
+        "name_uk": "Дроу, відданий Лолт",
+        "features": [
+          "Особливі варіанти діалогів",
+          "Вибір Лолт як божества Жреця"
+        ]
+      },
+      {
+        "name": "Seldarine Drow",
+        "name_uk": "Селдарінський дроу",
+        "features": [
+          "Відмінні від Lolth-Sworn варіанти діалогів"
+        ]
+      }
+    ],
+    "tags": [
+      "drow",
+      "дроу",
+      "lolth-sworn",
+      "seldarine",
+      "superior darkvision",
+      "расова магія"
+    ],
+    "source": "BG3 Wiki",
+    "sourceUrl": "https://bg3.wiki/wiki/Drow",
+    "gameVersion": "Patch 8"
+  },
+  {
+    "id": "race-half-elf",
+    "category": "races",
+    "title": "Напівельф (Half-Elf)",
+    "content": "Напівельфи мають темний зір на 12 м та Fey Ancestry: перевагу на рятівні кидки проти зачарування й імунітет до магічного сну. Існують три підраси: High Half-Elf, Wood Half-Elf та Drow Half-Elf.",
+    "subraces": [
+      {
+        "name": "High Half-Elf",
+        "name_uk": "Високий напівельф",
+        "features": [
+          "Вибір одного заговору зі списку Чарівника"
+        ]
+      },
+      {
+        "name": "Wood Half-Elf",
+        "name_uk": "Лісовий напівельф",
+        "features": [
+          "Швидкість пересування 10,5 м",
+          "Навичка Stealth"
+        ]
+      },
+      {
+        "name": "Drow Half-Elf",
+        "name_uk": "Напівельф-дроу",
+        "features": [
+          "Dancing Lights",
+          "Faerie Fire з третього рівня",
+          "Darkness з п'ятого рівня"
+        ]
+      }
+    ],
+    "tags": [
+      "half-elf",
+      "напівельф",
+      "high half-elf",
+      "wood half-elf",
+      "drow half-elf"
+    ],
+    "source": "BG3 Wiki",
+    "sourceUrl": "https://bg3.wiki/wiki/Half-Elf",
+    "gameVersion": "Patch 8"
+  },
+  {
+    "id": "race-half-orc",
+    "category": "races",
+    "title": "Напіворк (Half-Orc)",
+    "content": "Напіворки мають темний зір на 12 м. Relentless Endurance дозволяє один раз за довгий відпочинок залишитися з 1 очком здоров'я замість втрати свідомості при зниженні здоров'я до нуля. Savage Attacks посилює критичні удари. Напіворки не мають підрас.",
+    "subraces": [],
+    "tags": [
+      "half-orc",
+      "напіворк",
+      "relentless endurance",
+      "savage attacks",
+      "darkvision"
+    ],
+    "source": "BG3 Wiki",
+    "sourceUrl": "https://bg3.wiki/wiki/Half-Orc",
+    "gameVersion": "Patch 8"
+  },
+  {
+    "id": "race-halfling",
+    "category": "races",
+    "title": "Напіврослик (Halfling)",
+    "content": "Напіврослики мають Lucky: коли на кидку атаки, перевірки характеристики або рятівному кидку випадає 1, результат можна перекинути. Також мають Brave — перевагу на рятівні кидки проти переляку. Підраси: Lightfoot Halfling та Strongheart Halfling.",
+    "subraces": [
+      {
+        "name": "Lightfoot Halfling",
+        "name_uk": "Легконогий напіврослик",
+        "features": [
+          "Naturally Stealthy — перевага на перевірки Stealth за відповідних умов"
+        ]
+      },
+      {
+        "name": "Strongheart Halfling",
+        "name_uk": "Міцносердий напіврослик",
+        "features": [
+          "Strongheart Resilience — перевага на рятівні кидки проти отрути та опір шкоді отрутою"
+        ]
+      }
+    ],
+    "tags": [
+      "halfling",
+      "напіврослик",
+      "lightfoot",
+      "strongheart",
+      "lucky",
+      "brave"
+    ],
+    "source": "BG3 Wiki",
+    "sourceUrl": "https://bg3.wiki/wiki/Halfling",
+    "gameVersion": "Patch 8"
+  },
+  {
+    "id": "race-dwarf",
+    "category": "races",
+    "title": "Дворф (Dwarf)",
+    "content": "Дворфи мають Dwarven Resilience — перевагу на рятівні кидки проти отрути та опір шкоді отрутою. Існують три підраси: Gold Dwarf, Shield Dwarf та Duergar.",
+    "subraces": [
+      {
+        "name": "Gold Dwarf",
+        "name_uk": "Золотий дворф",
+        "features": [
+          "Dwarven Toughness — додаткове максимальне здоров'я"
+        ]
+      },
+      {
+        "name": "Shield Dwarf",
+        "name_uk": "Щитовий дворф",
+        "features": [
+          "Особливості підраси та її зовнішнього походження"
+        ]
+      },
+      {
+        "name": "Duergar",
+        "name_uk": "Дуергар",
+        "features": [
+          "Superior Darkvision",
+          "Duergar Resilience",
+          "Enlarge",
+          "Invisibility з п'ятого рівня"
+        ]
+      }
+    ],
+    "tags": [
+      "dwarf",
+      "дворф",
+      "gold dwarf",
+      "shield dwarf",
+      "duergar",
+      "poison resistance"
+    ],
+    "source": "BG3 Wiki",
+    "sourceUrl": "https://bg3.wiki/wiki/Dwarf",
+    "gameVersion": "Patch 8"
+  },
+  {
+    "id": "race-gnome",
+    "category": "races",
+    "title": "Гном (Gnome)",
+    "content": "Гноми мають Gnome Cunning — перевагу на рятівні кидки Інтелекту, Мудрості та Харизми. Підраси: Rock Gnome, Forest Gnome та Deep Gnome.",
+    "subraces": [
+      {
+        "name": "Rock Gnome",
+        "name_uk": "Скельний гном",
+        "features": [
+          "Artificer's Lore — додаткові знання та бонус до перевірок історії"
+        ]
+      },
+      {
+        "name": "Forest Gnome",
+        "name_uk": "Лісовий гном",
+        "features": [
+          "Speak with Animals — можливість спілкуватися з тваринами"
+        ]
+      },
+      {
+        "name": "Deep Gnome",
+        "name_uk": "Підземний гном",
+        "features": [
+          "Superior Darkvision",
+          "Перевага на перевірки Stealth"
+        ]
+      }
+    ],
+    "tags": [
+      "gnome",
+      "гном",
+      "rock gnome",
+      "forest gnome",
+      "deep gnome",
+      "gnome cunning"
+    ],
+    "source": "BG3 Wiki",
+    "sourceUrl": "https://bg3.wiki/wiki/Gnome",
+    "gameVersion": "Patch 8"
+  },
+  {
+    "id": "race-tiefling",
+    "category": "races",
+    "title": "Тіфлінг (Tiefling)",
+    "content": "Тіфлінги мають темний зір на 12 м та Hellish Resistance — опір шкоді вогнем. Три підраси: Asmodeus Tiefling, Mephistopheles Tiefling та Zariel Tiefling. Кожна має власний набір расових заклять.",
+    "subraces": [
+      {
+        "name": "Asmodeus Tiefling",
+        "name_uk": "Тіфлінг Асмодея",
+        "features": [
+          "Produce Flame",
+          "Hellish Rebuke з третього рівня",
+          "Darkness з п'ятого рівня"
+        ]
+      },
+      {
+        "name": "Mephistopheles Tiefling",
+        "name_uk": "Тіфлінг Мефістофеля",
+        "features": [
+          "Mage Hand",
+          "Burning Hands з третього рівня",
+          "Flame Blade з п'ятого рівня"
+        ]
+      },
+      {
+        "name": "Zariel Tiefling",
+        "name_uk": "Тіфлінг Заріеля",
+        "features": [
+          "Thaumaturgy",
+          "Searing Smite з третього рівня",
+          "Branding Smite з п'ятого рівня"
+        ]
+      }
+    ],
+    "tags": [
+      "tiefling",
+      "тіфлінг",
+      "asmodeus",
+      "mephistopheles",
+      "zariel",
+      "fire resistance"
+    ],
+    "source": "BG3 Wiki",
+    "sourceUrl": "https://bg3.wiki/wiki/Tiefling",
+    "gameVersion": "Patch 8"
+  },
+  {
+    "id": "race-githyanki",
+    "category": "races",
+    "title": "Гіт'янки (Githyanki)",
+    "content": "Гіт'янки не мають підрас. Їхня особливість Astral Knowledge дозволяє отримати володіння навичками, пов'язаними з обраною характеристикою. Також мають расову магію: Mage Hand, Enhance Leap та Misty Step, які відкриваються поступово.",
+    "subraces": [],
+    "tags": [
+      "githyanki",
+      "гітьянки",
+      "astral knowledge",
+      "mage hand",
+      "enhanced leap",
+      "misty step"
+    ],
+    "source": "BG3 Wiki",
+    "sourceUrl": "https://bg3.wiki/wiki/Githyanki",
+    "gameVersion": "Patch 8"
+  },
+  {
+    "id": "race-dragonborn",
+    "category": "races",
+    "title": "Дракононароджений (Dragonborn)",
+    "content": "Дракононароджені мають Draconic Ancestry. Вибір драконячого походження визначає тип шкоди, до якої персонаж має опір, та тип дихальної атаки. Десять варіантів походження: Black, Blue, Brass, Bronze, Copper, Gold, Green, Red, Silver та White.",
+    "subraces": [
+      {
+        "name": "Black Dragonborn",
+        "name_uk": "Чорний дракононароджений",
+        "features": [
+          "Опір кислоті",
+          "Дихання кислотою"
+        ]
+      },
+      {
+        "name": "Blue Dragonborn",
+        "name_uk": "Синій дракононароджений",
+        "features": [
+          "Опір блискавці",
+          "Дихання блискавкою"
+        ]
+      },
+      {
+        "name": "Brass Dragonborn",
+        "name_uk": "Латунний дракононароджений",
+        "features": [
+          "Опір вогню",
+          "Дихання вогнем"
+        ]
+      },
+      {
+        "name": "Bronze Dragonborn",
+        "name_uk": "Бронзовий дракононароджений",
+        "features": [
+          "Опір блискавці",
+          "Дихання блискавкою"
+        ]
+      },
+      {
+        "name": "Copper Dragonborn",
+        "name_uk": "Мідний дракононароджений",
+        "features": [
+          "Опір кислоті",
+          "Дихання кислотою"
+        ]
+      },
+      {
+        "name": "Gold Dragonborn",
+        "name_uk": "Золотий дракононароджений",
+        "features": [
+          "Опір вогню",
+          "Дихання вогнем"
+        ]
+      },
+      {
+        "name": "Green Dragonborn",
+        "name_uk": "Зелений дракононароджений",
+        "features": [
+          "Опір отруті",
+          "Дихання отрутою"
+        ]
+      },
+      {
+        "name": "Red Dragonborn",
+        "name_uk": "Червоний дракононароджений",
+        "features": [
+          "Опір вогню",
+          "Дихання вогнем"
+        ]
+      },
+      {
+        "name": "Silver Dragonborn",
+        "name_uk": "Срібний дракононароджений",
+        "features": [
+          "Опір холоду",
+          "Дихання холодом"
+        ]
+      },
+      {
+        "name": "White Dragonborn",
+        "name_uk": "Білий дракононароджений",
+        "features": [
+          "Опір холоду",
+          "Дихання холодом"
+        ]
+      }
+    ],
+    "tags": [
+      "dragonborn",
+      "дракононароджений",
+      "draconic ancestry",
+      "дихання",
+      "опір шкоді"
+    ],
+    "source": "BG3 Wiki",
+    "sourceUrl": "https://bg3.wiki/wiki/Dragonborn",
+    "gameVersion": "Patch 8"
+  },
+  {
+    "id": "racial-spells-high-elf",
+    "category": "racial-spells",
+    "title": "Расові закляття High Elf та High Half-Elf",
+    "content": "High Elf та High Half-Elf отримують один заговор зі списку заклять Чарівника на вибір під час створення персонажа. Заговор можна використовувати без обмеження кількості застосувань. Якщо заговор потребує кидка атаки або рятівного кидка, використовується Інтелект.",
+    "spells": [
+      {
+        "level": 1,
+        "spell": "Cantrip of choice from Wizard spell list",
+        "uk": "Заговор зі списку Чарівника на вибір",
+        "recharge": "Без обмежень"
+      }
+    ],
+    "tags": [
+      "high elf",
+      "high half-elf",
+      "заговор",
+      "інтелект"
+    ],
+    "source": "BG3 Wiki",
+    "sourceUrl": "https://bg3.wiki/wiki/Elf",
+    "gameVersion": "Patch 8"
+  },
+  {
+    "id": "racial-spells-drow",
+    "category": "racial-spells",
+    "title": "Расова магія Drow та Drow Half-Elf",
+    "content": "Drow та Drow Half-Elf отримують однаковий набір расових заклять. Dancing Lights доступне з першого рівня, Faerie Fire відкривається на третьому рівні, Darkness — на п'ятому. Faerie Fire використовує Харизму для визначення складності рятівного кидка.",
+    "spells": [
+      {
+        "level": 1,
+        "spell": "Dancing Lights",
+        "uk": "Танцюючі вогники",
+        "recharge": "Без обмежень"
+      },
+      {
+        "level": 3,
+        "spell": "Faerie Fire",
+        "uk": "Чарівний вогонь",
+        "recharge": "Один раз за довгий відпочинок"
+      },
+      {
+        "level": 5,
+        "spell": "Darkness",
+        "uk": "Темрява",
+        "recharge": "Один раз за довгий відпочинок"
+      }
+    ],
+    "spellcastingAbility": "Charisma",
+    "tags": [
+      "drow",
+      "drow half-elf",
+      "расова магія",
+      "харизма"
+    ],
+    "source": "BG3 Wiki",
+    "sourceUrl": "https://bg3.wiki/wiki/Drow",
+    "gameVersion": "Patch 8"
+  },
+  {
+    "id": "racial-spells-asmodeus",
+    "category": "racial-spells",
+    "title": "Расова магія Asmodeus Tiefling",
+    "content": "Тіфлінги Асмодея отримують расову магію Infernal Legacy. Produce Flame доступне з першого рівня, Hellish Rebuke — з третього, Darkness — з п'ятого. Закляття, що залежать від показника заклинання, використовують Харизму.",
+    "spells": [
+      {
+        "level": 1,
+        "spell": "Produce Flame",
+        "uk": "Створення полум'я",
+        "recharge": "Без обмежень"
+      },
+      {
+        "level": 3,
+        "spell": "Hellish Rebuke",
+        "uk": "Пекельна відплата",
+        "recharge": "Один раз за довгий відпочинок"
+      },
+      {
+        "level": 5,
+        "spell": "Darkness",
+        "uk": "Темрява",
+        "recharge": "Один раз за довгий відпочинок"
+      }
+    ],
+    "spellcastingAbility": "Charisma",
+    "tags": [
+      "tiefling",
+      "asmodeus",
+      "infernal legacy",
+      "харизма"
+    ],
+    "source": "BG3 Wiki",
+    "sourceUrl": "https://bg3.wiki/wiki/Tiefling",
+    "gameVersion": "Patch 8"
+  },
+  {
+    "id": "racial-spells-mephistopheles",
+    "category": "racial-spells",
+    "title": "Расова магія Mephistopheles Tiefling",
+    "content": "Тіфлінги Мефістофеля отримують расову магію Legacy of Cania. Mage Hand доступне з першого рівня, Burning Hands — з третього, Flame Blade — з п'ятого. Закляття, що залежать від показника заклинання, використовують Харизму.",
+    "spells": [
+      {
+        "level": 1,
+        "spell": "Mage Hand",
+        "uk": "Магічна рука",
+        "recharge": "Без обмежень"
+      },
+      {
+        "level": 3,
+        "spell": "Burning Hands",
+        "uk": "Палаючі долоні",
+        "recharge": "Один раз за довгий відпочинок"
+      },
+      {
+        "level": 5,
+        "spell": "Flame Blade",
+        "uk": "Вогняний клинок",
+        "recharge": "Один раз за довгий відпочинок"
+      }
+    ],
+    "spellcastingAbility": "Charisma",
+    "tags": [
+      "tiefling",
+      "mephistopheles",
+      "legacy of cania",
+      "харизма"
+    ],
+    "source": "BG3 Wiki",
+    "sourceUrl": "https://bg3.wiki/wiki/Tiefling",
+    "gameVersion": "Patch 8"
+  },
+  {
+    "id": "racial-spells-zariel",
+    "category": "racial-spells",
+    "title": "Расова магія Zariel Tiefling",
+    "content": "Тіфлінги Заріеля отримують расову магію Legacy of Avernus. Thaumaturgy доступне з першого рівня, Searing Smite — з третього, Branding Smite — з п'ятого. Закляття, що залежать від показника заклинання, використовують Харизму.",
+    "spells": [
+      {
+        "level": 1,
+        "spell": "Thaumaturgy",
+        "uk": "Тавматургія",
+        "recharge": "Без обмежень"
+      },
+      {
+        "level": 3,
+        "spell": "Searing Smite",
+        "uk": "Пекучий удар",
+        "recharge": "Один раз за довгий відпочинок"
+      },
+      {
+        "level": 5,
+        "spell": "Branding Smite",
+        "uk": "Клеймувальний удар",
+        "recharge": "Один раз за довгий відпочинок"
+      }
+    ],
+    "spellcastingAbility": "Charisma",
+    "tags": [
+      "tiefling",
+      "zariel",
+      "legacy of avernus",
+      "харизма"
+    ],
+    "source": "BG3 Wiki",
+    "sourceUrl": "https://bg3.wiki/wiki/Tiefling",
+    "gameVersion": "Patch 8"
+  },
+  {
+    "id": "racial-spells-githyanki",
+    "category": "racial-spells",
+    "title": "Псіонічні здібності Githyanki",
+    "content": "Гіт'янки отримують Githyanki Psionics. Mage Hand доступне з першого рівня, Enhance Leap — з третього, Misty Step — з п'ятого. Mage Hand використовує Інтелект як характеристику заклинання. Расові закляття не потребують витрати комірок заклять.",
+    "spells": [
+      {
+        "level": 1,
+        "spell": "Mage Hand",
+        "uk": "Магічна рука",
+        "recharge": "Без обмежень"
+      },
+      {
+        "level": 3,
+        "spell": "Enhance Leap",
+        "uk": "Посилений стрибок",
+        "recharge": "Один раз за довгий відпочинок"
+      },
+      {
+        "level": 5,
+        "spell": "Misty Step",
+        "uk": "Туманний крок",
+        "recharge": "Один раз за довгий відпочинок"
+      }
+    ],
+    "spellcastingAbility": "Intelligence",
+    "tags": [
+      "githyanki",
+      "гітьянки",
+      "githyanki psionics",
+      "інтелект"
+    ],
+    "source": "BG3 Wiki",
+    "sourceUrl": "https://bg3.wiki/wiki/Githyanki",
+    "gameVersion": "Patch 8"
+  },
+  {
+    "id": "racial-spells-forest-gnome",
+    "category": "racial-spells",
+    "title": "Расове закляття Forest Gnome",
+    "content": "Лісові гноми отримують Speak with Animals — можливість спілкуватися з тваринами. Закляття доступне з першого рівня та може використовуватися необмежену кількість разів.",
+    "spells": [
+      {
+        "level": 1,
+        "spell": "Speak with Animals",
+        "uk": "Розмова з тваринами",
+        "recharge": "Без обмежень"
+      }
+    ],
+    "tags": [
+      "forest gnome",
+      "лісовий гном",
+      "speak with animals"
+    ],
+    "source": "BG3 Wiki",
+    "sourceUrl": "https://bg3.wiki/wiki/Gnome",
+    "gameVersion": "Patch 8"
+  },
+  {
+    "id": "racial-spells-duergar",
+    "category": "racial-spells",
+    "title": "Магія Duergar",
+    "content": "Дуергари отримують Duergar Magic. Enlarge відкривається на третьому рівні, Invisibility — на п'ятому. Enlarge відновлюється після довгого відпочинку. Invisibility відновлюється після бою. Ці здібності не витрачають комірки заклять і не потребують концентрації.",
+    "spells": [
+      {
+        "level": 3,
+        "spell": "Enlarge",
+        "uk": "Збільшення",
+        "recharge": "Один раз за довгий відпочинок"
+      },
+      {
+        "level": 5,
+        "spell": "Invisibility",
+        "uk": "Невидимість",
+        "recharge": "Після бою"
+      }
+    ],
+    "tags": [
+      "duergar",
+      "дуергар",
+      "duergar magic"
+    ],
+    "source": "BG3 Wiki",
+    "sourceUrl": "https://bg3.wiki/wiki/Dwarf",
+    "gameVersion": "Patch 8"
+  },
+  {
+    "id": "spell-cantrip",
+    "category": "magic-basics",
+    "title": "Заговор (Cantrip)",
+    "content": "Заговор — це просте магічне вміння, яке персонаж може використовувати без витрати комірок заклять. Заговори зазвичай не потребують підготовки. Їхня ефективність може масштабуватися залежно від рівня персонажа.",
+    "tags": [
+      "cantrip",
+      "заговор",
+      "магія",
+      "комірки заклять"
+    ],
+    "source": "BG3 Wiki",
+    "sourceUrl": "https://bg3.wiki/wiki/Cantrips",
+    "gameVersion": "Patch 8"
+  },
+  {
+    "id": "spell-level",
+    "category": "magic-basics",
+    "title": "Рівень закляття (Spell Level)",
+    "content": "Закляття мають рівні від першого до шостого. Рівень закляття визначає його магічну складність і вимоги до комірки. Рівень закляття не є рівнем персонажа. Наприклад, персонаж п'ятого рівня може використовувати закляття першого, другого або третього рівня, якщо має відповідні можливості класу.",
+    "tags": [
+      "spell level",
+      "рівень закляття",
+      "магія"
+    ],
+    "source": "BG3 Wiki",
+    "sourceUrl": "https://bg3.wiki/wiki/Spells",
+    "gameVersion": "Patch 8"
+  },
+  {
+    "id": "spell-slots",
+    "category": "magic-basics",
+    "title": "Комірки заклять (Spell Slots)",
+    "content": "Комірки заклять — це обмежений ресурс для використання більшості заклять. Кожне закляття витрачає комірку відповідного або вищого рівня. Комірки зазвичай відновлюються після довгого відпочинку. Заговори не витрачають комірок.",
+    "tags": [
+      "spell slots",
+      "комірки заклять",
+      "відпочинок",
+      "магія"
+    ],
+    "source": "BG3 Wiki",
+    "sourceUrl": "https://bg3.wiki/wiki/Spells",
+    "gameVersion": "Patch 8"
+  },
+  {
+    "id": "spell-upcasting",
+    "category": "magic-basics",
+    "title": "Підвищення рівня закляття (Upcasting)",
+    "content": "Деякі закляття можна застосовувати за допомогою комірки вищого рівня. Це може збільшити шкоду, кількість цілей або тривалість ефекту. Конкретна зміна залежить від закляття. Не кожне закляття має додатковий ефект від підвищення рівня.",
+    "tags": [
+      "upcasting",
+      "підвищення рівня",
+      "комірки заклять"
+    ],
+    "source": "BG3 Wiki",
+    "sourceUrl": "https://bg3.wiki/wiki/Spells",
+    "gameVersion": "Patch 8"
+  },
+  {
+    "id": "spell-concentration",
+    "category": "magic-basics",
+    "title": "Концентрація (Concentration)",
+    "content": "Деякі закляття потребують концентрації для підтримання ефекту. Персонаж може підтримувати лише одне таке закляття одночасно. Застосування іншого закляття з концентрацією припиняє попереднє. Отримання шкоди може спричинити перевірку концентрації. Якщо перевірка провалена, ефект закляття завершується.",
+    "tags": [
+      "concentration",
+      "концентрація",
+      "закляття"
+    ],
+    "source": "BG3 Wiki",
+    "sourceUrl": "https://bg3.wiki/wiki/Concentration",
+    "gameVersion": "Patch 8"
+  },
+  {
+    "id": "spell-preparation",
+    "category": "magic-basics",
+    "title": "Підготовка заклять (Prepared Spells)",
+    "content": "Деякі класи повинні заздалегідь обирати закляття, які будуть доступні для використання. Жрець, Друїд, Паладин і Чарівник можуть змінювати підготовлені закляття поза боєм. Бард, Чародій і Чаклун переважно використовують відомі закляття, а не систему підготовки.",
+    "tags": [
+      "prepared spells",
+      "підготовка заклять",
+      "класи",
+      "паладин"
+    ],
+    "source": "BG3 Wiki",
+    "sourceUrl": "https://bg3.wiki/wiki/Spells",
+    "gameVersion": "Patch 8"
+  },
+  {
+    "id": "spellcasting-ability",
+    "category": "magic-basics",
+    "title": "Характеристика заклинання (Spellcasting Ability)",
+    "content": "Характеристика заклинання визначає ефективність магії персонажа. Вона впливає на складність рятівного кидка проти закляття та точність атак закляттями. Чарівник використовує Інтелект; Жрець, Друїд і Слідопит — Мудрість; Бард, Паладин, Чародій і Чаклун — Харизму. Для деяких здібностей та мультикласових комбінацій можливі винятки.",
+    "tags": [
+      "spellcasting ability",
+      "характеристика заклинання",
+      "інтелект",
+      "мудрість",
+      "харизма"
+    ],
+    "source": "BG3 Wiki",
+    "sourceUrl": "https://bg3.wiki/wiki/Spells",
+    "gameVersion": "Patch 8"
+  },
+  {
+    "id": "spell-save-dc",
+    "category": "magic-basics",
+    "title": "Складність рятівного кидка закляття (Spell Save DC)",
+    "content": "Spell Save DC визначає складність опору закляттю. Базова формула: 8 + бонус майстерності + модифікатор характеристики заклинання + інші бонуси. Ціль повинна пройти відповідний рятівний кидок, щоб уникнути або зменшити ефект закляття.",
+    "tags": [
+      "spell save dc",
+      "складність закляття",
+      "рятівний кидок"
+    ],
+    "source": "BG3 Wiki",
+    "sourceUrl": "https://bg3.wiki/wiki/Spells",
+    "gameVersion": "Patch 8"
+  },
+  {
+    "id": "spell-attack",
+    "category": "magic-basics",
+    "title": "Атака закляттям (Spell Attack)",
+    "content": "Деякі закляття потребують кидка атаки замість рятівного кидка цілі. Бонус атаки закляттям зазвичай дорівнює бонусу майстерності плюс модифікатор характеристики заклинання та інші бонуси. Результат порівнюється з класом броні цілі.",
+    "tags": [
+      "spell attack",
+      "атака закляттям",
+      "бонус атаки"
+    ],
+    "source": "BG3 Wiki",
+    "sourceUrl": "https://bg3.wiki/wiki/Spells",
+    "gameVersion": "Patch 8"
+  },
+  {
+    "id": "spell-rest",
+    "category": "magic-basics",
+    "title": "Відновлення магічних ресурсів",
+    "content": "Більшість комірок заклять відновлюється після довгого відпочинку. Деякі класи мають особливі механіки відновлення. Наприклад, Чаклун відновлює свої комірки після короткого або довгого відпочинку. Чарівник має здатність Arcane Recovery для відновлення частини комірок поза боєм.",
+    "tags": [
+      "відпочинок",
+      "комірки заклять",
+      "arcane recovery",
+      "warlock"
+    ],
+    "source": "BG3 Wiki",
+    "sourceUrl": "https://bg3.wiki/wiki/Spell_Slots",
+    "gameVersion": "Patch 8"
+  },
+  {
+    "id": "damage-bludgeoning",
+    "category": "damage-types",
+    "title": "Bludgeoning — дробильна шкода",
+    "content": "Один із трьох фізичних типів шкоди. Позначає дробильну шкоду.",
+    "tags": [
+      "bludgeoning",
+      "дробильна",
+      "фізична"
+    ],
+    "sourceUrl": "https://bg3.wiki/wiki/Damage_types",
+    "source": "BG3 Wiki",
+    "gameVersion": "Patch 8"
+  },
+  {
+    "id": "damage-piercing",
+    "category": "damage-types",
+    "title": "Piercing — колюча шкода",
+    "content": "Один із трьох фізичних типів шкоди. Позначає колючу шкоду.",
+    "tags": [
+      "piercing",
+      "колюча",
+      "фізична"
+    ],
+    "sourceUrl": "https://bg3.wiki/wiki/Damage_types",
+    "source": "BG3 Wiki",
+    "gameVersion": "Patch 8"
+  },
+  {
+    "id": "damage-slashing",
+    "category": "damage-types",
+    "title": "Slashing — рубальна шкода",
+    "content": "Один із трьох фізичних типів шкоди. Позначає рубальну шкоду.",
+    "tags": [
+      "slashing",
+      "рубальна",
+      "фізична"
+    ],
+    "sourceUrl": "https://bg3.wiki/wiki/Damage_types",
+    "source": "BG3 Wiki",
+    "gameVersion": "Patch 8"
+  },
+  {
+    "id": "damage-acid",
+    "category": "damage-types",
+    "title": "Acid — кислотна шкода",
+    "content": "Тип шкоди, пов'язаний із кислотою.",
+    "tags": [
+      "acid",
+      "кислота",
+      "стихійна"
+    ],
+    "sourceUrl": "https://bg3.wiki/wiki/Damage_types",
+    "source": "BG3 Wiki",
+    "gameVersion": "Patch 8"
+  },
+  {
+    "id": "damage-cold",
+    "category": "damage-types",
+    "title": "Cold — холодова шкода",
+    "content": "Тип шкоди, пов'язаний із холодом та льодом.",
+    "tags": [
+      "cold",
+      "холод",
+      "лід",
+      "стихійна"
+    ],
+    "sourceUrl": "https://bg3.wiki/wiki/Damage_types",
+    "source": "BG3 Wiki",
+    "gameVersion": "Patch 8"
+  },
+  {
+    "id": "damage-fire",
+    "category": "damage-types",
+    "title": "Fire — вогняна шкода",
+    "content": "Тип шкоди, пов'язаний із вогнем.",
+    "tags": [
+      "fire",
+      "вогонь",
+      "стихійна"
+    ],
+    "sourceUrl": "https://bg3.wiki/wiki/Damage_types",
+    "source": "BG3 Wiki",
+    "gameVersion": "Patch 8"
+  },
+  {
+    "id": "damage-force",
+    "category": "damage-types",
+    "title": "Force — силова шкода",
+    "content": "Особливий тип магічної шкоди, який не належить до трьох фізичних типів.",
+    "tags": [
+      "force",
+      "силова",
+      "магічна"
+    ],
+    "sourceUrl": "https://bg3.wiki/wiki/Damage_types",
+    "source": "BG3 Wiki",
+    "gameVersion": "Patch 8"
+  },
+  {
+    "id": "damage-lightning",
+    "category": "damage-types",
+    "title": "Lightning — електрична шкода",
+    "content": "Тип шкоди, пов'язаний із блискавкою та електрикою.",
+    "tags": [
+      "lightning",
+      "блискавка",
+      "електрика",
+      "стихійна"
+    ],
+    "sourceUrl": "https://bg3.wiki/wiki/Damage_types",
+    "source": "BG3 Wiki",
+    "gameVersion": "Patch 8"
+  },
+  {
+    "id": "damage-necrotic",
+    "category": "damage-types",
+    "title": "Necrotic — некротична шкода",
+    "content": "Тип магічної шкоди, пов'язаний із некротичною енергією.",
+    "tags": [
+      "necrotic",
+      "некротична",
+      "магічна"
+    ],
+    "sourceUrl": "https://bg3.wiki/wiki/Damage_types",
+    "source": "BG3 Wiki",
+    "gameVersion": "Patch 8"
+  },
+  {
+    "id": "damage-poison",
+    "category": "damage-types",
+    "title": "Poison — отруйна шкода",
+    "content": "Тип шкоди, пов'язаний з отрутою.",
+    "tags": [
+      "poison",
+      "отрута",
+      "стихійна"
+    ],
+    "sourceUrl": "https://bg3.wiki/wiki/Damage_types",
+    "source": "BG3 Wiki",
+    "gameVersion": "Patch 8"
+  },
+  {
+    "id": "damage-psychic",
+    "category": "damage-types",
+    "title": "Psychic — психічна шкода",
+    "content": "Тип магічної шкоди, пов'язаний із впливом на свідомість.",
+    "tags": [
+      "psychic",
+      "психічна",
+      "магічна"
+    ],
+    "sourceUrl": "https://bg3.wiki/wiki/Damage_types",
+    "source": "BG3 Wiki",
+    "gameVersion": "Patch 8"
+  },
+  {
+    "id": "damage-radiant",
+    "category": "damage-types",
+    "title": "Radiant — промениста шкода",
+    "content": "Тип магічної шкоди, пов'язаний зі світлом та променистою енергією.",
+    "tags": [
+      "radiant",
+      "промениста",
+      "магічна"
+    ],
+    "sourceUrl": "https://bg3.wiki/wiki/Damage_types",
+    "source": "BG3 Wiki",
+    "gameVersion": "Patch 8"
+  },
+  {
+    "id": "damage-thunder",
+    "category": "damage-types",
+    "title": "Thunder — громова шкода",
+    "content": "Тип шкоди, пов'язаний із громом та звуковими хвилями.",
+    "tags": [
+      "thunder",
+      "громова",
+      "стихійна"
+    ],
+    "sourceUrl": "https://bg3.wiki/wiki/Damage_types",
+    "source": "BG3 Wiki",
+    "gameVersion": "Patch 8"
+  },
+  {
+    "id": "damage-resistance",
+    "category": "damage-mechanics",
+    "title": "Опір (Resistance)",
+    "content": "Опір зменшує отриману шкоду відповідного типу вдвічі. Наприклад, якщо персонаж отримує 20 одиниць вогняної шкоди, а має опір до вогню, він отримає 10 одиниць.",
+    "tags": [
+      "resistance",
+      "опір",
+      "зменшення шкоди"
+    ],
+    "sourceUrl": "https://bg3.wiki/wiki/Resistances",
+    "source": "BG3 Wiki",
+    "gameVersion": "Patch 8"
+  },
+  {
+    "id": "damage-vulnerability",
+    "category": "damage-mechanics",
+    "title": "Вразливість (Vulnerability)",
+    "content": "Вразливість збільшує отриману шкоду відповідного типу вдвічі. Наприклад, якщо персонаж отримує 20 одиниць вогняної шкоди, а має вразливість до вогню, він отримає 40 одиниць.",
+    "tags": [
+      "vulnerability",
+      "вразливість",
+      "збільшення шкоди"
+    ],
+    "sourceUrl": "https://bg3.wiki/wiki/Resistances",
+    "source": "BG3 Wiki",
+    "gameVersion": "Patch 8"
+  },
+  {
+    "id": "damage-immunity",
+    "category": "damage-mechanics",
+    "title": "Імунітет (Immunity)",
+    "content": "Імунітет повністю усуває шкоду відповідного типу. Якщо істота має імунітет до вогню, вона не отримує вогняної шкоди.",
+    "tags": [
+      "immunity",
+      "імунітет",
+      "нульова шкода"
+    ],
+    "sourceUrl": "https://bg3.wiki/wiki/Resistances",
+    "source": "BG3 Wiki",
+    "gameVersion": "Patch 8"
+  },
+  {
+    "id": "damage-resistance-interaction",
+    "category": "damage-mechanics",
+    "title": "Взаємодія опору та вразливості",
+    "content": "Якщо істота одночасно має опір і вразливість до одного типу шкоди, ці ефекти взаємно скасовуються. Імунітет має пріоритет і не скасовується опором або вразливістю. Кілька однакових джерел опору не створюють додаткового зменшення шкоди.",
+    "tags": [
+      "resistance",
+      "vulnerability",
+      "immunity",
+      "взаємодія"
+    ],
+    "sourceUrl": "https://bg3.wiki/wiki/Resistances",
+    "source": "BG3 Wiki",
+    "gameVersion": "Patch 8"
+  },
+  {
+    "id": "weapon-dagger",
+    "category": "weapons",
+    "title": "Кинджал (Dagger)",
+    "content": "Легка зброя. Можна екіпірувати в основну або другу руку. Базова шкода 1d4, колюча. Властивості: Finesse (для атаки й шкоди можна брати Спритність замість Сили), Light, Thrown (можна метати).",
+    "tags": [
+      "dagger",
+      "кинжал",
+      "light",
+      "finesse",
+      "thrown"
+    ],
+    "sourceUrl": "https://bg3.wiki/wiki/Dagger",
+    "source": "BG3 Wiki",
+    "gameVersion": "Patch 8"
+  },
+  {
+    "id": "weapon-shortsword",
+    "category": "weapons",
+    "title": "Короткий меч (Shortsword)",
+    "content": "Легка зброя. Можна екіпірувати в основну або другу руку. Базова шкода 1d6, колюча. Властивості: Finesse та Light.",
+    "tags": [
+      "shortsword",
+      "короткий меч",
+      "light",
+      "finesse"
+    ],
+    "sourceUrl": "https://bg3.wiki/wiki/Shortsword",
+    "source": "BG3 Wiki",
+    "gameVersion": "Patch 8"
+  },
+  {
+    "id": "weapon-rapier",
+    "category": "weapons",
+    "title": "Рапіра (Rapier)",
+    "content": "Одноручна зброя. Можна використовувати разом зі щитом або залишити другу руку вільною. Базова шкода 1d8, колюча. Властивості: Finesse (можна брати Спритність замість Сили).",
+    "tags": [
+      "rapier",
+      "рапіра",
+      "finesse"
+    ],
+    "sourceUrl": "https://bg3.wiki/wiki/Rapier",
+    "source": "BG3 Wiki",
+    "gameVersion": "Patch 8"
+  },
+  {
+    "id": "weapon-longsword",
+    "category": "weapons",
+    "title": "Довгий меч (Longsword)",
+    "content": "Універсальна зброя. Можна використовувати однією рукою зі щитом або двома руками. Базова шкода 1d8, рубальна. Властивості: Versatile: двома руками шкода 1d10.",
+    "tags": [
+      "longsword",
+      "довгий меч",
+      "versatile"
+    ],
+    "sourceUrl": "https://bg3.wiki/wiki/Longsword",
+    "source": "BG3 Wiki",
+    "gameVersion": "Patch 8"
+  },
+  {
+    "id": "weapon-battleaxe",
+    "category": "weapons",
+    "title": "Бойова сокира (Battleaxe)",
+    "content": "Універсальна зброя. Можна використовувати однією рукою зі щитом або двома руками. Базова шкода 1d8, рубальна. Властивості: Versatile: двома руками шкода 1d10.",
+    "tags": [
+      "battleaxe",
+      "бойова сокира",
+      "versatile"
+    ],
+    "sourceUrl": "https://bg3.wiki/wiki/Battleaxe",
+    "source": "BG3 Wiki",
+    "gameVersion": "Patch 8"
+  },
+  {
+    "id": "weapon-warhammer",
+    "category": "weapons",
+    "title": "Бойовий молот (Warhammer)",
+    "content": "Універсальна зброя. Можна використовувати однією рукою зі щитом або двома руками. Базова шкода 1d8, дробильна. Властивості: Versatile: двома руками шкода 1d10.",
+    "tags": [
+      "warhammer",
+      "бойовий молот",
+      "versatile"
+    ],
+    "sourceUrl": "https://bg3.wiki/wiki/Warhammer",
+    "source": "BG3 Wiki",
+    "gameVersion": "Patch 8"
+  },
+  {
+    "id": "weapon-mace",
+    "category": "weapons",
+    "title": "Булава (Mace)",
+    "content": "Одноручна зброя. Можна використовувати разом зі щитом або залишити другу руку вільною. Базова шкода 1d6, дробильна. Властивості: Без особливих властивостей.",
+    "tags": [
+      "mace",
+      "булава"
+    ],
+    "sourceUrl": "https://bg3.wiki/wiki/Mace",
+    "source": "BG3 Wiki",
+    "gameVersion": "Patch 8"
+  },
+  {
+    "id": "weapon-spear",
+    "category": "weapons",
+    "title": "Спис (Spear)",
+    "content": "Універсальна зброя. Можна використовувати однією рукою зі щитом або двома руками. Базова шкода 1d6, колюча. Властивості: Versatile: двома руками шкода 1d8. Thrown (можна метати).",
+    "tags": [
+      "spear",
+      "спис",
+      "versatile",
+      "thrown"
+    ],
+    "sourceUrl": "https://bg3.wiki/wiki/Spear",
+    "source": "BG3 Wiki",
+    "gameVersion": "Patch 8"
+  },
+  {
+    "id": "weapon-trident",
+    "category": "weapons",
+    "title": "Тризуб (Trident)",
+    "content": "Універсальна зброя. Можна використовувати однією рукою зі щитом або двома руками. Базова шкода 1d6, колюча. Властивості: Versatile: двома руками шкода 1d8. Thrown (можна метати).",
+    "tags": [
+      "trident",
+      "тризуб",
+      "versatile",
+      "thrown"
+    ],
+    "sourceUrl": "https://bg3.wiki/wiki/Trident",
+    "source": "BG3 Wiki",
+    "gameVersion": "Patch 8"
+  },
+  {
+    "id": "weapon-greatsword",
+    "category": "weapons",
+    "title": "Дворучний меч (Greatsword)",
+    "content": "Важка зброя, для екіпірування потребує обох рук. Базова шкода 2d6, рубальна. Властивості: Heavy та Two-handed.",
+    "tags": [
+      "greatsword",
+      "дворучний меч",
+      "heavy",
+      "two-handed"
+    ],
+    "sourceUrl": "https://bg3.wiki/wiki/Greatsword",
+    "source": "BG3 Wiki",
+    "gameVersion": "Patch 8"
+  },
+  {
+    "id": "weapon-greataxe",
+    "category": "weapons",
+    "title": "Велика сокира (Greataxe)",
+    "content": "Важка зброя, для екіпірування потребує обох рук. Базова шкода 1d12, рубальна. Властивості: Heavy та Two-handed.",
+    "tags": [
+      "greataxe",
+      "велика сокира",
+      "heavy",
+      "two-handed"
+    ],
+    "sourceUrl": "https://bg3.wiki/wiki/Greataxe",
+    "source": "BG3 Wiki",
+    "gameVersion": "Patch 8"
+  },
+  {
+    "id": "weapon-halberd",
+    "category": "weapons",
+    "title": "Алебарда (Halberd)",
+    "content": "Важка зброя, для екіпірування потребує обох рук. Базова шкода 1d10, рубальна. Властивості: Heavy, Two-handed та Reach (збільшена дальність ближньої атаки).",
+    "tags": [
+      "halberd",
+      "алебарда",
+      "heavy",
+      "two-handed",
+      "reach"
+    ],
+    "sourceUrl": "https://bg3.wiki/wiki/Halberd",
+    "source": "BG3 Wiki",
+    "gameVersion": "Patch 8"
+  },
+  {
+    "id": "weapon-glaive",
+    "category": "weapons",
+    "title": "Глефа (Glaive)",
+    "content": "Важка зброя, для екіпірування потребує обох рук. Базова шкода 1d10, рубальна. Властивості: Heavy, Two-handed та Reach (збільшена дальність ближньої атаки).",
+    "tags": [
+      "glaive",
+      "глефа",
+      "heavy",
+      "two-handed",
+      "reach"
+    ],
+    "sourceUrl": "https://bg3.wiki/wiki/Glaive",
+    "source": "BG3 Wiki",
+    "gameVersion": "Patch 8"
+  },
+  {
+    "id": "weapon-quarterstaff",
+    "category": "weapons",
+    "title": "Палиця (Quarterstaff)",
+    "content": "Універсальна зброя. Можна використовувати однією або двома руками. Базова шкода 1d6, дробильна. Властивості: Versatile: двома руками шкода 1d8.",
+    "tags": [
+      "quarterstaff",
+      "палиця",
+      "versatile"
+    ],
+    "sourceUrl": "https://bg3.wiki/wiki/Quarterstaff",
+    "source": "BG3 Wiki",
+    "gameVersion": "Patch 8"
+  },
+  {
+    "id": "weapon-club",
+    "category": "weapons",
+    "title": "Дубина (Club)",
+    "content": "Одноручна зброя. Можна використовувати разом зі щитом або залишити другу руку вільною. Базова шкода 1d4, дробильна. Властивості: Light.",
+    "tags": [
+      "club",
+      "дубина",
+      "light"
+    ],
+    "sourceUrl": "https://bg3.wiki/wiki/Club",
+    "source": "BG3 Wiki",
+    "gameVersion": "Patch 8"
+  },
+  {
+    "id": "weapon-greatclub",
+    "category": "weapons",
+    "title": "Велика дубина (Greatclub)",
+    "content": "Дворучна зброя, для екіпірування потребує обох рук. Базова шкода 1d8, дробильна. Властивості: Two-handed.",
+    "tags": [
+      "greatclub",
+      "велика дубина",
+      "two-handed"
+    ],
+    "sourceUrl": "https://bg3.wiki/wiki/Greatclub",
+    "source": "BG3 Wiki",
+    "gameVersion": "Patch 8"
+  },
+  {
+    "id": "weapon-shortbow",
+    "category": "weapons",
+    "title": "Короткий лук (Shortbow)",
+    "content": "Далекобійна зброя, для екіпірування потребує обох рук. Базова шкода 1d6, колюча. Властивості: Ranged, Two-handed.",
+    "tags": [
+      "shortbow",
+      "короткий лук",
+      "ranged",
+      "two-handed"
+    ],
+    "sourceUrl": "https://bg3.wiki/wiki/Shortbow",
+    "source": "BG3 Wiki",
+    "gameVersion": "Patch 8"
+  },
+  {
+    "id": "weapon-longbow",
+    "category": "weapons",
+    "title": "Довгий лук (Longbow)",
+    "content": "Далекобійна зброя, для екіпірування потребує обох рук. Базова шкода 1d8, колюча. Властивості: Ranged, Two-handed, Heavy.",
+    "tags": [
+      "longbow",
+      "довгий лук",
+      "ranged",
+      "two-handed",
+      "heavy"
+    ],
+    "sourceUrl": "https://bg3.wiki/wiki/Longbow",
+    "source": "BG3 Wiki",
+    "gameVersion": "Patch 8"
+  },
+  {
+    "id": "weapon-light-crossbow",
+    "category": "weapons",
+    "title": "Легкий арбалет (Light Crossbow)",
+    "content": "Далекобійна зброя, для екіпірування потребує обох рук. Базова шкода 1d8, колюча. Властивості: Ranged, Two-handed.",
+    "tags": [
+      "light crossbow",
+      "легкий арбалет",
+      "ranged",
+      "two-handed"
+    ],
+    "sourceUrl": "https://bg3.wiki/wiki/Light_Crossbow",
+    "source": "BG3 Wiki",
+    "gameVersion": "Patch 8"
+  },
+  {
+    "id": "weapon-heavy-crossbow",
+    "category": "weapons",
+    "title": "Важкий арбалет (Heavy Crossbow)",
+    "content": "Далекобійна зброя, для екіпірування потребує обох рук. Базова шкода 1d10, колюча. Властивості: Ranged, Two-handed, Heavy.",
+    "tags": [
+      "heavy crossbow",
+      "важкий арбалет",
+      "ranged",
+      "two-handed",
+      "heavy"
+    ],
+    "sourceUrl": "https://bg3.wiki/wiki/Heavy_Crossbow",
+    "source": "BG3 Wiki",
+    "gameVersion": "Patch 8"
+  },
+  {
+    "id": "weapon-hand-crossbow",
+    "category": "weapons",
+    "title": "Ручний арбалет (Hand Crossbow)",
+    "content": "Легка далекобійна зброя. Можна екіпірувати в основну або другу руку. Базова шкода 1d6, колюча. Властивості: Ranged, Light.",
+    "tags": [
+      "hand crossbow",
+      "ручний арбалет",
+      "ranged",
+      "light"
+    ],
+    "sourceUrl": "https://bg3.wiki/wiki/Hand_Crossbow",
+    "source": "BG3 Wiki",
+    "gameVersion": "Patch 8"
+  },
+  {
+    "id": "skills-overview",
+    "category": "skills",
+    "title": "Навички (Skills): загальні відомості",
+    "content": "Навичок у Baldur's Gate 3 вісімнадцять, кожна прив'язана до однієї з характеристик. Статура не має власних навичок. Володіння навичкою додає бонус майстерності до перевірки. Передісторія надає володіння двома навичками, а клас на першому рівні — кількома додатковими.",
+    "tags": [
+      "навички",
+      "skills",
+      "володіння",
+      "proficiency"
+    ],
+    "source": "BG3 Wiki",
+    "sourceUrl": "https://bg3.wiki/wiki/Skills",
+    "gameVersion": "Patch 8"
+  },
+  {
+    "id": "skills-strength",
+    "category": "skills",
+    "title": "Навички Сили (Strength)",
+    "content": "Сила має одну навичку: Атлетика (Athletics). Вона впливає на стрибки, штовхання (Shove) та силові перевірки.",
+    "tags": [
+      "атлетика",
+      "athletics",
+      "сила",
+      "shove"
+    ],
+    "source": "BG3 Wiki",
+    "sourceUrl": "https://bg3.wiki/wiki/Skills",
+    "gameVersion": "Patch 8"
+  },
+  {
+    "id": "skills-dexterity",
+    "category": "skills",
+    "title": "Навички Спритності (Dexterity)",
+    "content": "Спритність має три навички: Акробатика (Acrobatics), Спритність рук (Sleight of Hand) та Прихованість (Stealth).",
+    "tags": [
+      "акробатика",
+      "acrobatics",
+      "sleight of hand",
+      "спритність рук",
+      "stealth",
+      "прихованість",
+      "спритність"
+    ],
+    "source": "BG3 Wiki",
+    "sourceUrl": "https://bg3.wiki/wiki/Skills",
+    "gameVersion": "Patch 8"
+  },
+  {
+    "id": "skills-intelligence",
+    "category": "skills",
+    "title": "Навички Інтелекту (Intelligence)",
+    "content": "Інтелект має п'ять навичок: Магія (Arcana), Історія (History), Розслідування (Investigation), Природа (Nature) та Релігія (Religion).",
+    "tags": [
+      "arcana",
+      "history",
+      "investigation",
+      "nature",
+      "religion",
+      "інтелект",
+      "магія",
+      "історія",
+      "розслідування",
+      "природа",
+      "релігія"
+    ],
+    "source": "BG3 Wiki",
+    "sourceUrl": "https://bg3.wiki/wiki/Skills",
+    "gameVersion": "Patch 8"
+  },
+  {
+    "id": "skills-wisdom",
+    "category": "skills",
+    "title": "Навички Мудрості (Wisdom)",
+    "content": "Мудрість має п'ять навичок: Поводження з тваринами (Animal Handling), Проникливість (Insight), Медицина (Medicine), Сприйняття (Perception) та Виживання (Survival).",
+    "tags": [
+      "animal handling",
+      "insight",
+      "medicine",
+      "perception",
+      "survival",
+      "мудрість",
+      "проникливість",
+      "медицина",
+      "сприйняття",
+      "виживання"
+    ],
+    "source": "BG3 Wiki",
+    "sourceUrl": "https://bg3.wiki/wiki/Skills",
+    "gameVersion": "Patch 8"
+  },
+  {
+    "id": "skills-charisma",
+    "category": "skills",
+    "title": "Навички Харизми (Charisma)",
+    "content": "Харизма має чотири навички: Обман (Deception), Залякування (Intimidation), Виступ (Performance) та Переконання (Persuasion).",
+    "tags": [
+      "deception",
+      "intimidation",
+      "performance",
+      "persuasion",
+      "харизма",
+      "обман",
+      "залякування",
+      "виступ",
+      "переконання"
+    ],
+    "source": "BG3 Wiki",
+    "sourceUrl": "https://bg3.wiki/wiki/Skills",
+    "gameVersion": "Patch 8"
+  },
+  {
+    "id": "background-acolyte",
+    "category": "backgrounds",
+    "title": "Аколіт (Acolyte)",
+    "content": "Передісторія Аколіт (Acolyte) надає володіння навичками: Проникливість (Insight) і Релігія (Religion). Передісторію обирають під час створення персонажа, змінити її після початку гри не можна.",
+    "tags": [
+      "передісторія",
+      "background",
+      "acolyte",
+      "insight",
+      "religion"
+    ],
+    "source": "BG3 Wiki",
+    "sourceUrl": "https://bg3.wiki/wiki/Backgrounds",
+    "gameVersion": "Patch 8"
+  },
+  {
+    "id": "background-charlatan",
+    "category": "backgrounds",
+    "title": "Шарлатан (Charlatan)",
+    "content": "Передісторія Шарлатан (Charlatan) надає володіння навичками: Обман (Deception) і Спритність рук (Sleight of Hand). Передісторію обирають під час створення персонажа, змінити її після початку гри не можна.",
+    "tags": [
+      "передісторія",
+      "background",
+      "charlatan",
+      "deception",
+      "sleight of hand"
+    ],
+    "source": "BG3 Wiki",
+    "sourceUrl": "https://bg3.wiki/wiki/Backgrounds",
+    "gameVersion": "Patch 8"
+  },
+  {
+    "id": "background-criminal",
+    "category": "backgrounds",
+    "title": "Злочинець (Criminal)",
+    "content": "Передісторія Злочинець (Criminal) надає володіння навичками: Обман (Deception) і Прихованість (Stealth). Передісторію обирають під час створення персонажа, змінити її після початку гри не можна.",
+    "tags": [
+      "передісторія",
+      "background",
+      "criminal",
+      "deception",
+      "stealth"
+    ],
+    "source": "BG3 Wiki",
+    "sourceUrl": "https://bg3.wiki/wiki/Backgrounds",
+    "gameVersion": "Patch 8"
+  },
+  {
+    "id": "background-entertainer",
+    "category": "backgrounds",
+    "title": "Артист (Entertainer)",
+    "content": "Передісторія Артист (Entertainer) надає володіння навичками: Акробатика (Acrobatics) і Виступ (Performance). Передісторію обирають під час створення персонажа, змінити її після початку гри не можна.",
+    "tags": [
+      "передісторія",
+      "background",
+      "entertainer",
+      "acrobatics",
+      "performance"
+    ],
+    "source": "BG3 Wiki",
+    "sourceUrl": "https://bg3.wiki/wiki/Backgrounds",
+    "gameVersion": "Patch 8"
+  },
+  {
+    "id": "background-folk-hero",
+    "category": "backgrounds",
+    "title": "Народний герой (Folk Hero)",
+    "content": "Передісторія Народний герой (Folk Hero) надає володіння навичками: Поводження з тваринами (Animal Handling) і Виживання (Survival). Передісторію обирають під час створення персонажа, змінити її після початку гри не можна.",
+    "tags": [
+      "передісторія",
+      "background",
+      "folk hero",
+      "animal handling",
+      "survival"
+    ],
+    "source": "BG3 Wiki",
+    "sourceUrl": "https://bg3.wiki/wiki/Backgrounds",
+    "gameVersion": "Patch 8"
+  },
+  {
+    "id": "background-guild-artisan",
+    "category": "backgrounds",
+    "title": "Гільдійський майстер (Guild Artisan)",
+    "content": "Передісторія Гільдійський майстер (Guild Artisan) надає володіння навичками: Проникливість (Insight) і Переконання (Persuasion). Передісторію обирають під час створення персонажа, змінити її після початку гри не можна.",
+    "tags": [
+      "передісторія",
+      "background",
+      "guild artisan",
+      "insight",
+      "persuasion"
+    ],
+    "source": "BG3 Wiki",
+    "sourceUrl": "https://bg3.wiki/wiki/Backgrounds",
+    "gameVersion": "Patch 8"
+  },
+  {
+    "id": "background-noble",
+    "category": "backgrounds",
+    "title": "Шляхтич (Noble)",
+    "content": "Передісторія Шляхтич (Noble) надає володіння навичками: Історія (History) і Переконання (Persuasion). Передісторію обирають під час створення персонажа, змінити її після початку гри не можна.",
+    "tags": [
+      "передісторія",
+      "background",
+      "noble",
+      "history",
+      "persuasion"
+    ],
+    "source": "BG3 Wiki",
+    "sourceUrl": "https://bg3.wiki/wiki/Backgrounds",
+    "gameVersion": "Patch 8"
+  },
+  {
+    "id": "background-outlander",
+    "category": "backgrounds",
+    "title": "Чужинець (Outlander)",
+    "content": "Передісторія Чужинець (Outlander) надає володіння навичками: Атлетика (Athletics) і Виживання (Survival). Передісторію обирають під час створення персонажа, змінити її після початку гри не можна.",
+    "tags": [
+      "передісторія",
+      "background",
+      "outlander",
+      "athletics",
+      "survival"
+    ],
+    "source": "BG3 Wiki",
+    "sourceUrl": "https://bg3.wiki/wiki/Backgrounds",
+    "gameVersion": "Patch 8"
+  },
+  {
+    "id": "background-sage",
+    "category": "backgrounds",
+    "title": "Мудрець (Sage)",
+    "content": "Передісторія Мудрець (Sage) надає володіння навичками: Магія (Arcana) та Історія (History). Передісторію обирають під час створення персонажа, змінити її після початку гри не можна.",
+    "tags": [
+      "передісторія",
+      "background",
+      "sage",
+      "arcana",
+      "history"
+    ],
+    "source": "BG3 Wiki",
+    "sourceUrl": "https://bg3.wiki/wiki/Backgrounds",
+    "gameVersion": "Patch 8"
+  },
+  {
+    "id": "background-soldier",
+    "category": "backgrounds",
+    "title": "Солдат (Soldier)",
+    "content": "Передісторія Солдат (Soldier) надає володіння навичками: Атлетика (Athletics) і Залякування (Intimidation). Передісторію обирають під час створення персонажа, змінити її після початку гри не можна.",
+    "tags": [
+      "передісторія",
+      "background",
+      "soldier",
+      "athletics",
+      "intimidation"
+    ],
+    "source": "BG3 Wiki",
+    "sourceUrl": "https://bg3.wiki/wiki/Backgrounds",
+    "gameVersion": "Patch 8"
+  },
+  {
+    "id": "background-urchin",
+    "category": "backgrounds",
+    "title": "Безпритульний (Urchin)",
+    "content": "Передісторія Безпритульний (Urchin) надає володіння навичками: Спритність рук (Sleight of Hand) і Прихованість (Stealth). Передісторію обирають під час створення персонажа, змінити її після початку гри не можна.",
+    "tags": [
+      "передісторія",
+      "background",
+      "urchin",
+      "sleight of hand",
+      "stealth"
+    ],
+    "source": "BG3 Wiki",
+    "sourceUrl": "https://bg3.wiki/wiki/Backgrounds",
+    "gameVersion": "Patch 8"
+  },
+  {
+    "id": "background-haunted-one",
+    "category": "backgrounds",
+    "title": "Переслідуваний (Haunted One)",
+    "content": "Передісторія Переслідуваний (Haunted One) надає володіння навичками Медицина (Medicine) і Залякування (Intimidation). Вона доступна лише для персонажа Dark Urge.",
+    "tags": [
+      "передісторія",
+      "background",
+      "haunted one",
+      "dark urge",
+      "medicine",
+      "intimidation"
+    ],
+    "source": "BG3 Wiki",
+    "sourceUrl": "https://bg3.wiki/wiki/Backgrounds",
+    "gameVersion": "Patch 8"
+  },
+  {
+    "id": "companion-astarion",
+    "category": "companions",
+    "title": "Астаріон (Astarion)",
+    "content": "Астаріон (Astarion) — компаньйон, якого можна залучити до загону. Раса: Високий ельф (High Elf). Клас: Плут (Rogue). Тут наведено лише базову інформацію про персонажа без розкриття сюжету.",
+    "tags": [
+      "компаньйон",
+      "companion",
+      "astarion",
+      "high elf",
+      "rogue"
+    ],
+    "source": "BG3 Wiki",
+    "sourceUrl": "https://bg3.wiki/wiki/Astarion",
+    "gameVersion": "Patch 8"
+  },
+  {
+    "id": "companion-gale",
+    "category": "companions",
+    "title": "Гейл (Gale)",
+    "content": "Гейл (Gale) — компаньйон, якого можна залучити до загону. Раса: Людина (Human). Клас: Чарівник (Wizard). Тут наведено лише базову інформацію про персонажа без розкриття сюжету.",
+    "tags": [
+      "компаньйон",
+      "companion",
+      "gale",
+      "human",
+      "wizard"
+    ],
+    "source": "BG3 Wiki",
+    "sourceUrl": "https://bg3.wiki/wiki/Gale",
+    "gameVersion": "Patch 8"
+  },
+  {
+    "id": "companion-karlach",
+    "category": "companions",
+    "title": "Карлах (Karlach)",
+    "content": "Карлах (Karlach) — компаньйон, якого можна залучити до загону. Раса: Тіфлінг (Tiefling). Клас: Варвар (Barbarian). Тут наведено лише базову інформацію про персонажа без розкриття сюжету.",
+    "tags": [
+      "компаньйон",
+      "companion",
+      "karlach",
+      "tiefling",
+      "barbarian"
+    ],
+    "source": "BG3 Wiki",
+    "sourceUrl": "https://bg3.wiki/wiki/Karlach",
+    "gameVersion": "Patch 8"
+  },
+  {
+    "id": "companion-laezel",
+    "category": "companions",
+    "title": "Лаезель (Lae'zel)",
+    "content": "Лаезель (Lae'zel) — компаньйон, якого можна залучити до загону. Раса: Гіт'янки (Githyanki). Клас: Воїн (Fighter). Тут наведено лише базову інформацію про персонажа без розкриття сюжету.",
+    "tags": [
+      "компаньйон",
+      "companion",
+      "laezel",
+      "githyanki",
+      "fighter"
+    ],
+    "source": "BG3 Wiki",
+    "sourceUrl": "https://bg3.wiki/wiki/Lae%27zel",
+    "gameVersion": "Patch 8"
+  },
+  {
+    "id": "companion-shadowheart",
+    "category": "companions",
+    "title": "Тіньосерда (Shadowheart)",
+    "content": "Тіньосерда (Shadowheart) — компаньйон, якого можна залучити до загону. Раса: Напівельф (Half-Elf). Клас: Жрець (Cleric). Тут наведено лише базову інформацію про персонажа без розкриття сюжету.",
+    "tags": [
+      "компаньйон",
+      "companion",
+      "shadowheart",
+      "half-elf",
+      "cleric"
+    ],
+    "source": "BG3 Wiki",
+    "sourceUrl": "https://bg3.wiki/wiki/Shadowheart",
+    "gameVersion": "Patch 8"
+  },
+  {
+    "id": "companion-wyll",
+    "category": "companions",
+    "title": "Вілл (Wyll)",
+    "content": "Вілл (Wyll) — компаньйон, якого можна залучити до загону. Раса: Людина (Human). Клас: Чаклун (Warlock). Тут наведено лише базову інформацію про персонажа без розкриття сюжету.",
+    "tags": [
+      "компаньйон",
+      "companion",
+      "wyll",
+      "human",
+      "warlock"
+    ],
+    "source": "BG3 Wiki",
+    "sourceUrl": "https://bg3.wiki/wiki/Wyll",
+    "gameVersion": "Patch 8"
+  },
+  {
+    "id": "companion-halsin",
+    "category": "companions",
+    "title": "Гальсін (Halsin)",
+    "content": "Гальсін (Halsin) — компаньйон, якого можна залучити до загону. Раса: Лісовий ельф (Wood Elf). Клас: Друїд (Druid). Тут наведено лише базову інформацію про персонажа без розкриття сюжету.",
+    "tags": [
+      "компаньйон",
+      "companion",
+      "halsin",
+      "wood elf",
+      "druid"
+    ],
+    "source": "BG3 Wiki",
+    "sourceUrl": "https://bg3.wiki/wiki/Halsin",
+    "gameVersion": "Patch 8"
+  },
+  {
+    "id": "companion-jaheira",
+    "category": "companions",
+    "title": "Джахейра (Jaheira)",
+    "content": "Джахейра (Jaheira) — компаньйон, якого можна залучити до загону. Раса: Напівельф (Half-Elf). Клас: Друїд (Druid). Тут наведено лише базову інформацію про персонажа без розкриття сюжету.",
+    "tags": [
+      "компаньйон",
+      "companion",
+      "jaheira",
+      "half-elf",
+      "druid"
+    ],
+    "source": "BG3 Wiki",
+    "sourceUrl": "https://bg3.wiki/wiki/Jaheira",
+    "gameVersion": "Patch 8"
+  },
+  {
+    "id": "companion-minsc",
+    "category": "companions",
+    "title": "Мінск (Minsc)",
+    "content": "Мінск (Minsc) — компаньйон, якого можна залучити до загону. Раса: Людина (Human). Клас: Слідопит (Ranger). Тут наведено лише базову інформацію про персонажа без розкриття сюжету.",
+    "tags": [
+      "компаньйон",
+      "companion",
+      "minsc",
+      "human",
+      "ranger"
+    ],
+    "source": "BG3 Wiki",
+    "sourceUrl": "https://bg3.wiki/wiki/Minsc",
+    "gameVersion": "Patch 8"
+  },
+  {
+    "id": "companion-minthara",
+    "category": "companions",
+    "title": "Мінтара (Minthara)",
+    "content": "Мінтара (Minthara) — компаньйон, якого можна залучити до загону. Раса: Дроу (Drow). Клас: Паладин (Paladin). Тут наведено лише базову інформацію про персонажа без розкриття сюжету.",
+    "tags": [
+      "компаньйон",
+      "companion",
+      "minthara",
+      "drow",
+      "paladin"
+    ],
+    "source": "BG3 Wiki",
+    "sourceUrl": "https://bg3.wiki/wiki/Minthara",
+    "gameVersion": "Patch 8"
+  },
+  {
+    "id": "party-size",
+    "category": "game-basics",
+    "title": "Розмір загону",
+    "content": "У бойовому загоні може бути до чотирьох персонажів. У мультиплеєрі грають до чотирьох гравців. Компаньйони, яких немає в активному загоні, залишаються в таборі.",
+    "tags": [
+      "загін",
+      "party",
+      "мультиплеєр",
+      "табір"
+    ],
+    "source": "BG3 Wiki",
+    "sourceUrl": "https://bg3.wiki/wiki/Party",
+    "gameVersion": "Patch 8"
+  },
+  {
+    "id": "origin-characters",
+    "category": "game-basics",
+    "title": "Готові персонажі (Origin)",
+    "content": "Крім власного персонажа, можна пограти за готових персонажів Origin або за Dark Urge. Компаньйони Origin: Астаріон, Гейл, Карлах, Лаезель, Тіньосерда та Вілл.",
+    "tags": [
+      "origin",
+      "dark urge",
+      "готовий персонаж",
+      "компаньйони"
+    ],
+    "source": "BG3 Wiki",
+    "sourceUrl": "https://bg3.wiki/wiki/Origin",
+    "gameVersion": "Patch 8"
+  },
+  {
+    "id": "actions-economy",
+    "category": "actions",
+    "title": "Дії, бонусні дії та реакції",
+    "content": "Кожного ходу персонаж має одну дію, одну бонусну дію та рух. Також є реакція, яку можна використати один раз за раунд поза власним ходом, наприклад для атаки можливості. Деякі дії витрачають і дію, і бонусну дію.",
+    "tags": [
+      "дія",
+      "action",
+      "бонусна дія",
+      "bonus action",
+      "реакція",
+      "reaction",
+      "хід"
+    ],
+    "source": "BG3 Wiki",
+    "sourceUrl": "https://bg3.wiki/wiki/Actions",
+    "gameVersion": "Patch 8"
+  },
+  {
+    "id": "action-dash",
+    "category": "actions",
+    "title": "Ривок (Dash)",
+    "content": "Ривок — звичайна дія, яка подвоює швидкість пересування на цей хід. Плут і Монах можуть використовувати Ривок як бонусну дію завдяки здібностям Cunning Action та Step of the Wind.",
+    "tags": [
+      "dash",
+      "ривок",
+      "швидкість",
+      "cunning action"
+    ],
+    "source": "BG3 Wiki",
+    "sourceUrl": "https://bg3.wiki/wiki/Actions",
+    "gameVersion": "Patch 8"
+  },
+  {
+    "id": "action-disengage",
+    "category": "actions",
+    "title": "Відступ (Disengage)",
+    "content": "Відступ — звичайна дія, після якої рух цього ходу не провокує атак можливості. Плут через Cunning Action може відступати бонусною дією.",
+    "tags": [
+      "disengage",
+      "відступ",
+      "атака можливості",
+      "opportunity attack"
+    ],
+    "source": "BG3 Wiki",
+    "sourceUrl": "https://bg3.wiki/wiki/Actions",
+    "gameVersion": "Patch 8"
+  },
+  {
+    "id": "action-help",
+    "category": "actions",
+    "title": "Допомога (Help)",
+    "content": "Допомога — звичайна дія, якою можна підтримати союзника, наприклад підняти повалену істоту з нульовим здоров'ям або зняти з союзника Burning.",
+    "tags": [
+      "help",
+      "допомога",
+      "повалений",
+      "downed"
+    ],
+    "source": "BG3 Wiki",
+    "sourceUrl": "https://bg3.wiki/wiki/Actions",
+    "gameVersion": "Patch 8"
+  },
+  {
+    "id": "action-hide",
+    "category": "actions",
+    "title": "Приховування (Hide)",
+    "content": "Приховування — бонусна дія. Результат залежить від навички Прихованість (Stealth) і від того, чи бачать вас вороги.",
+    "tags": [
+      "hide",
+      "приховування",
+      "stealth",
+      "бонусна дія"
+    ],
+    "source": "BG3 Wiki",
+    "sourceUrl": "https://bg3.wiki/wiki/Actions",
+    "gameVersion": "Patch 8"
+  },
+  {
+    "id": "action-shove",
+    "category": "actions",
+    "title": "Штовхання (Shove)",
+    "content": "Штовхання — бонусна дія, якою можна відштовхнути ціль. Відстань залежить від Сили, а результат — від Атлетики та Акробатики. Ворога можна скинути з уступу.",
+    "tags": [
+      "shove",
+      "штовхання",
+      "сила",
+      "бонусна дія"
+    ],
+    "source": "BG3 Wiki",
+    "sourceUrl": "https://bg3.wiki/wiki/Actions",
+    "gameVersion": "Patch 8"
+  },
+  {
+    "id": "action-jump",
+    "category": "actions",
+    "title": "Стрибок (Jump)",
+    "content": "Стрибок — бонусна дія. Відстань стрибка залежить від Сили, а сам стрибок споживає частину швидкості пересування.",
+    "tags": [
+      "jump",
+      "стрибок",
+      "сила",
+      "бонусна дія"
+    ],
+    "source": "BG3 Wiki",
+    "sourceUrl": "https://bg3.wiki/wiki/Actions",
+    "gameVersion": "Patch 8"
+  },
+  {
+    "id": "action-dip",
+    "category": "actions",
+    "title": "Занурення зброї (Dip)",
+    "content": "Занурення — бонусна дія: зброю опускають у поверхню, наприклад вогонь чи отруту, щоб змінити поверхню або посилити зброю.",
+    "tags": [
+      "dip",
+      "занурення",
+      "зброя",
+      "поверхня",
+      "бонусна дія"
+    ],
+    "source": "BG3 Wiki",
+    "sourceUrl": "https://bg3.wiki/wiki/Actions",
+    "gameVersion": "Patch 8"
+  },
+  {
+    "id": "opportunity-attack",
+    "category": "combat",
+    "title": "Атака можливості (Opportunity Attack)",
+    "content": "Коли істота виходить із зони ближнього бою ворога, той може використати реакцію й атакувати її. Відступ (Disengage) дозволяє уникнути атаки можливості.",
+    "tags": [
+      "атака можливості",
+      "opportunity attack",
+      "реакція",
+      "бій"
+    ],
+    "source": "BG3 Wiki",
+    "sourceUrl": "https://bg3.wiki/wiki/Opportunity_attack",
+    "gameVersion": "Patch 8"
+  },
+  {
+    "id": "rest-short",
+    "category": "rest",
+    "title": "Короткий відпочинок",
+    "content": "Загін може зробити короткий відпочинок двічі між довгими відпочинками, не повертаючись до табору. Він відновлює частину здоров'я та частину ресурсів, наприклад комірки Чаклуна, Second Wind і Action Surge Воїна.",
+    "tags": [
+      "короткий відпочинок",
+      "short rest",
+      "відновлення",
+      "чаклун",
+      "воїн"
+    ],
+    "source": "BG3 Wiki",
+    "sourceUrl": "https://bg3.wiki/wiki/Short_Rest",
+    "gameVersion": "Patch 8"
+  },
+  {
+    "id": "rest-long",
+    "category": "rest",
+    "title": "Довгий відпочинок",
+    "content": "Довгий відпочинок відбувається в таборі, минає ніч. Він відновлює все здоров'я, усі комірки заклять і ресурси, а також повертає обидва короткі відпочинки. Для повного ефекту потрібні табірні припаси.",
+    "tags": [
+      "довгий відпочинок",
+      "long rest",
+      "табір",
+      "комірки заклять"
+    ],
+    "source": "BG3 Wiki",
+    "sourceUrl": "https://bg3.wiki/wiki/Rest",
+    "gameVersion": "Patch 8"
+  },
+  {
+    "id": "camp-supplies",
+    "category": "rest",
+    "title": "Табірні припаси (Camp Supplies)",
+    "content": "Довгий відпочинок коштує 40 табірних припасів, а на складності Tactician та в Honour mode — 80. Припаси дають їжа, напої та спеціальні пакети.",
+    "tags": [
+      "табірні припаси",
+      "camp supplies",
+      "їжа",
+      "довгий відпочинок"
+    ],
+    "source": "BG3 Wiki",
+    "sourceUrl": "https://bg3.wiki/wiki/Camp_Supplies",
+    "gameVersion": "Patch 8"
+  },
+  {
+    "id": "difficulty-modes",
+    "category": "difficulty",
+    "title": "Рівні складності",
+    "content": "У грі є три базові рівні складності: Explorer (ворогів легше перемогти), Balanced (збалансований виклик) та Tactician (вороги використовують просунуті закляття й предмети). Також є Honour mode і гнучкий Custom mode.",
+    "tags": [
+      "складність",
+      "difficulty",
+      "explorer",
+      "balanced",
+      "tactician",
+      "honour",
+      "custom"
+    ],
+    "source": "BG3 Wiki",
+    "sourceUrl": "https://bg3.wiki/wiki/Difficulty",
+    "gameVersion": "Patch 8"
+  },
+  {
+    "id": "honour-mode",
+    "category": "difficulty",
+    "title": "Режим честі (Honour Mode)",
+    "content": "Honour mode — найскладніший режим: гра має єдине збереження, яке перезаписується, тому завантажувати попередні збереження не можна. Довгий відпочинок у ньому коштує 80 табірних припасів, як і на Tactician.",
+    "tags": [
+      "honour mode",
+      "режим честі",
+      "єдине збереження",
+      "складність"
+    ],
+    "source": "BG3 Wiki",
+    "sourceUrl": "https://bg3.wiki/wiki/Honour_Mode",
+    "gameVersion": "Patch 8"
+  },
+  {
+    "id": "condition-prone",
+    "category": "conditions",
+    "title": "Лежачий (Prone)",
+    "content": "Лежачий персонаж має перешкоду на кидки атаки, а атаки ближнього бою по ньому мають перевагу. Підвестися можна, витративши половину швидкості пересування.",
+    "tags": [
+      "prone",
+      "prone",
+      "стан",
+      "condition"
+    ],
+    "source": "BG3 Wiki",
+    "sourceUrl": "https://bg3.wiki/wiki/Prone",
+    "gameVersion": "Patch 8"
+  },
+  {
+    "id": "condition-blinded",
+    "category": "conditions",
+    "title": "Осліплений (Blinded)",
+    "content": "Осліплений персонаж має перешкоду на кидки атаки, а атаки по ньому мають перевагу. Закляття Darkness осліплює істот у своїй хмарі.",
+    "tags": [
+      "blinded",
+      "blinded",
+      "стан",
+      "condition"
+    ],
+    "source": "BG3 Wiki",
+    "sourceUrl": "https://bg3.wiki/wiki/Blinded",
+    "gameVersion": "Patch 8"
+  },
+  {
+    "id": "condition-frightened",
+    "category": "conditions",
+    "title": "Наляканий (Frightened)",
+    "content": "Наляканий персонаж має перешкоду на кидки атаки та перевірки характеристик і не може добровільно наближатися до джерела страху.",
+    "tags": [
+      "frightened",
+      "frightened",
+      "стан",
+      "condition"
+    ],
+    "source": "BG3 Wiki",
+    "sourceUrl": "https://bg3.wiki/wiki/Frightened",
+    "gameVersion": "Patch 8"
+  },
+  {
+    "id": "condition-charmed",
+    "category": "conditions",
+    "title": "Зачарований (Charmed)",
+    "content": "Зачарований персонаж не може атакувати того, хто його зачарував. Ельфи мають перевагу на рятівні кидки проти зачарування завдяки Fey Ancestry.",
+    "tags": [
+      "charmed",
+      "charmed",
+      "стан",
+      "condition"
+    ],
+    "source": "BG3 Wiki",
+    "sourceUrl": "https://bg3.wiki/wiki/Charmed",
+    "gameVersion": "Patch 8"
+  },
+  {
+    "id": "condition-paralyzed",
+    "category": "conditions",
+    "title": "Паралізований (Paralyzed)",
+    "content": "Паралізований персонаж не може діяти й рухатися, а влучання атак ближнього бою по ньому є критичними.",
+    "tags": [
+      "paralyzed",
+      "paralyzed",
+      "стан",
+      "condition"
+    ],
+    "source": "BG3 Wiki",
+    "sourceUrl": "https://bg3.wiki/wiki/Paralyzed",
+    "gameVersion": "Patch 8"
+  },
+  {
+    "id": "condition-poisoned",
+    "category": "conditions",
+    "title": "Отруєний (Poisoned)",
+    "content": "Отруєний персонаж має перешкоду на кидки атаки та перевірки характеристик.",
+    "tags": [
+      "poisoned",
+      "poisoned",
+      "стан",
+      "condition"
+    ],
+    "source": "BG3 Wiki",
+    "sourceUrl": "https://bg3.wiki/wiki/Poisoned",
+    "gameVersion": "Patch 8"
+  },
+  {
+    "id": "condition-stunned",
+    "category": "conditions",
+    "title": "Приголомшений (Stunned)",
+    "content": "Приголомшений персонаж не може діяти, а атаки по ньому мають перевагу.",
+    "tags": [
+      "stunned",
+      "stunned",
+      "стан",
+      "condition"
+    ],
+    "source": "BG3 Wiki",
+    "sourceUrl": "https://bg3.wiki/wiki/Stunned",
+    "gameVersion": "Patch 8"
+  },
+  {
+    "id": "condition-invisible",
+    "category": "conditions",
+    "title": "Невидимий (Invisible)",
+    "content": "Невидимий персонаж має перевагу на кидки атаки, а атаки по ньому мають перешкоду. Невидимість завершується після атаки або закляття, залежно від джерела.",
+    "tags": [
+      "invisible",
+      "invisible",
+      "стан",
+      "condition"
+    ],
+    "source": "BG3 Wiki",
+    "sourceUrl": "https://bg3.wiki/wiki/Invisible",
+    "gameVersion": "Patch 8"
+  },
+  {
+    "id": "condition-burning",
+    "category": "conditions",
+    "title": "Горіння (Burning)",
+    "content": "Істота, що горить, отримує вогняну шкоду щоходу. Вогонь можна загасити водою або за допомогою дії Help.",
+    "tags": [
+      "burning",
+      "burning",
+      "стан",
+      "condition"
+    ],
+    "source": "BG3 Wiki",
+    "sourceUrl": "https://bg3.wiki/wiki/Burning",
+    "gameVersion": "Patch 8"
+  },
+  {
+    "id": "surface-wet",
+    "category": "conditions",
+    "title": "Мокрий (Wet)",
+    "content": "Мокра істота має вразливість до шкоди блискавкою та холодом, а також опір вогню. Тому воду поєднують із закляттями блискавки й холоду.",
+    "tags": [
+      "wet",
+      "мокрий",
+      "вода",
+      "блискавка",
+      "холод",
+      "вразливість"
+    ],
+    "source": "BG3 Wiki",
+    "sourceUrl": "https://bg3.wiki/wiki/Wet",
+    "gameVersion": "Patch 8"
+  },
+  {
+    "id": "mech-advantage",
+    "category": "combat",
+    "title": "Перевага та перешкода",
+    "content": "За переваги кидають два d20 і беруть більший результат, за перешкоди — менший. Перевага й перешкода від різних джерел не складаються: якщо є обидві, кидок звичайний.",
+    "tags": [
+      "перевага",
+      "advantage",
+      "перешкода",
+      "disadvantage",
+      "d20"
+    ],
+    "source": "BG3 Wiki",
+    "sourceUrl": "https://bg3.wiki/wiki/Advantage",
+    "gameVersion": "Patch 8"
+  },
+  {
+    "id": "mech-critical",
+    "category": "combat",
+    "title": "Критичний удар",
+    "content": "Натуральна двадцятка на кидку атаки є критичним ударом: шкода подвоюється за рахунок додаткових кубиків шкоди. Деякі раси та класи посилюють критичні удари, наприклад Savage Attacks напіворка.",
+    "tags": [
+      "критичний удар",
+      "critical hit",
+      "натуральна 20",
+      "savage attacks"
+    ],
+    "source": "BG3 Wiki",
+    "sourceUrl": "https://bg3.wiki/wiki/Critical_hit",
+    "gameVersion": "Patch 8"
+  },
+  {
+    "id": "mech-ac",
+    "category": "combat",
+    "title": "Клас броні (Armour Class)",
+    "content": "Клас броні визначає, наскільки важко влучити в персонажа. Атака влучає, якщо результат кидка атаки не менший за клас броні цілі. Щит додає 2 до класу броні.",
+    "tags": [
+      "клас броні",
+      "armour class",
+      "ac",
+      "щит"
+    ],
+    "source": "BG3 Wiki",
+    "sourceUrl": "https://bg3.wiki/wiki/Armour_Class",
+    "gameVersion": "Patch 8"
+  },
+  {
+    "id": "mech-saving-throw",
+    "category": "combat",
+    "title": "Рятівні кидки (Saving Throws)",
+    "content": "Рятівний кидок дозволяє уникнути чи зменшити ефект закляття або здібності. Кидають d20, додають модифікатор характеристики й бонус майстерності, якщо персонаж має володіння цим рятівним кидком. Результат порівнюють зі складністю ефекту.",
+    "tags": [
+      "рятівний кидок",
+      "saving throw",
+      "складність",
+      "dc"
+    ],
+    "source": "BG3 Wiki",
+    "sourceUrl": "https://bg3.wiki/wiki/Saving_throw",
+    "gameVersion": "Patch 8"
+  },
+  {
+    "id": "mech-initiative",
+    "category": "combat",
+    "title": "Ініціатива",
+    "content": "Порядок ходів у бою визначає ініціатива: d20 плюс модифікатор Спритності. Чим вищий результат, тим раніше ходить персонаж.",
+    "tags": [
+      "ініціатива",
+      "initiative",
+      "спритність",
+      "порядок ходів"
+    ],
+    "source": "BG3 Wiki",
+    "sourceUrl": "https://bg3.wiki/wiki/Initiative",
+    "gameVersion": "Patch 8"
+  },
+  {
+    "id": "mech-death-saves",
+    "category": "combat",
+    "title": "Рятівні кидки від смерті",
+    "content": "Коли здоров'я падає до нуля, персонаж лежить без свідомості та щоходу кидає рятівний кидок від смерті. Результат 10 і більше — успіх, три успіхи стабілізують персонажа, три невдачі вбивають. Натуральна 20 повертає 1 здоров'я, а натуральна 1 рахується за дві невдачі.",
+    "tags": [
+      "смерть",
+      "death saving throw",
+      "нуль здоров'я",
+      "повалений",
+      "downed"
+    ],
+    "source": "BG3 Wiki",
+    "sourceUrl": "https://bg3.wiki/wiki/Death_saving_throw",
+    "gameVersion": "Patch 8"
+  },
+  {
+    "id": "mech-proficiency",
+    "category": "combat",
+    "title": "Бонус майстерності (Proficiency Bonus)",
+    "content": "Бонус майстерності залежить від рівня персонажа: +2 на рівнях 1–4, +3 на рівнях 5–8 та +4 на рівнях 9–12. Він додається до атак, навичок і рятівних кидків, у яких персонаж має володіння.",
+    "tags": [
+      "бонус майстерності",
+      "proficiency bonus",
+      "рівень"
+    ],
+    "source": "BG3 Wiki",
+    "sourceUrl": "https://bg3.wiki/wiki/Proficiency",
+    "gameVersion": "Patch 8"
+  },
+  {
+    "id": "mech-modifier",
+    "category": "combat",
+    "title": "Модифікатор характеристики",
+    "content": "Модифікатор дорівнює (значення характеристики − 10), поділене на 2 з округленням донизу. Наприклад, Спритність 16 дає модифікатор +3.",
+    "tags": [
+      "модифікатор",
+      "modifier",
+      "характеристика",
+      "ability score"
+    ],
+    "source": "BG3 Wiki",
+    "sourceUrl": "https://bg3.wiki/wiki/Ability_Scores",
+    "gameVersion": "Patch 8"
+  },
+  {
+    "id": "mech-concentration-dc",
+    "category": "magic-basics",
+    "title": "Складність перевірки концентрації",
+    "content": "Коли персонаж, що підтримує концентрацію, отримує шкоду, він проходить рятівний кидок Статури. Складність дорівнює 10 або половині отриманої шкоди, залежно від того, що більше.",
+    "tags": [
+      "концентрація",
+      "concentration",
+      "статура",
+      "складність",
+      "рятівний кидок"
+    ],
+    "source": "BG3 Wiki",
+    "sourceUrl": "https://bg3.wiki/wiki/Concentration",
+    "gameVersion": "Patch 8"
+  },
+  {
+    "id": "mech-sneak-attack",
+    "category": "combat",
+    "title": "Прихована атака (Sneak Attack)",
+    "content": "Плут завдає додаткової шкоди прихованою атакою один раз за хід. Для цього потрібна перевага на кидок атаки або союзник поруч із ціллю, а зброя має бути з властивістю Finesse чи дальнобійною. Додаткова шкода починається з 1d6 і зростає на 1d6 кожні два рівні Плута.",
+    "tags": [
+      "sneak attack",
+      "прихована атака",
+      "плут",
+      "finesse",
+      "перевага"
+    ],
+    "source": "BG3 Wiki",
+    "sourceUrl": "https://bg3.wiki/wiki/Sneak_Attack",
+    "gameVersion": "Patch 8"
+  },
+  {
+    "id": "mech-dual-wield",
+    "category": "combat",
+    "title": "Бій двома зброями",
+    "content": "Легку зброю можна тримати в обох руках: атака другою рукою виконується бонусною дією. До шкоди такої атаки не додається модифікатор характеристики. Кинджал, короткий меч, дубина та ручний арбалет є легкою зброєю.",
+    "tags": [
+      "dual wielding",
+      "дві зброї",
+      "light",
+      "бонусна дія",
+      "off-hand"
+    ],
+    "source": "BG3 Wiki",
+    "sourceUrl": "https://bg3.wiki/wiki/Dual_wielding",
+    "gameVersion": "Patch 8"
+  },
+  {
+    "id": "rogue-weapon-advice",
+    "category": "combat",
+    "title": "Зброя для Плута",
+    "content": "Для прихованих атак Плуту потрібна зброя з властивістю Finesse або дальнобійна. Серед звичайної зброї це кинджал, короткий меч і рапіра, а також короткий лук, довгий лук та ручний арбалет. Кинджал і короткий меч ще й легкі, тому підходять для бою двома зброями.",
+    "tags": [
+      "плут",
+      "rogue",
+      "зброя",
+      "finesse",
+      "кинджал",
+      "рапіра",
+      "короткий меч",
+      "sneak attack"
+    ],
+    "source": "BG3 Wiki",
+    "sourceUrl": "https://bg3.wiki/wiki/Rogue",
+    "gameVersion": "Patch 8"
+  },
+  {
+    "id": "creation-max-level",
+    "category": "creation",
+    "title": "Максимальний рівень",
+    "content": "Максимальний рівень персонажа в Baldur's Gate 3 — 12. Під час підвищення рівня можна обрати новий клас замість поточного, тобто мультикласувати.",
+    "tags": [
+      "максимальний рівень",
+      "12",
+      "level cap",
+      "мультиклас",
+      "multiclass"
+    ],
+    "source": "BG3 Wiki",
+    "sourceUrl": "https://bg3.wiki/wiki/Level",
+    "gameVersion": "Patch 8"
+  },
+  {
+    "id": "creation-point-buy",
+    "category": "creation",
+    "title": "Розподіл характеристик",
+    "content": "Характеристики розподіляють за системою 27 очок, значення від 8 до 15. Після цього додаються бонуси +2 та +1 до будь-яких двох характеристик на вибір, незалежно від раси.",
+    "tags": [
+      "27 очок",
+      "point buy",
+      "характеристики",
+      "бонус +2",
+      "+1"
+    ],
+    "source": "BG3 Wiki",
+    "sourceUrl": "https://bg3.wiki/wiki/Ability_Scores",
+    "gameVersion": "Patch 8"
+  },
+  {
+    "id": "creation-feats",
+    "category": "creation",
+    "title": "Риси та підвищення характеристик",
+    "content": "На рівнях 4, 8 і 12 персонаж обирає: підвищити одну характеристику на 2, дві на 1 або взяти рису (feat). Воїн отримує додаткову можливість на 6 рівні, а Плут — на 10.",
+    "tags": [
+      "риси",
+      "feats",
+      "asi",
+      "підвищення характеристик",
+      "рівень 4"
+    ],
+    "source": "BG3 Wiki",
+    "sourceUrl": "https://bg3.wiki/wiki/Feats",
+    "gameVersion": "Patch 8"
+  },
+  {
+    "id": "feat-great-weapon-master",
+    "category": "feats",
+    "title": "Great Weapon Master",
+    "content": "Риса Great Weapon Master. Дозволяє атакувати з важкою зброєю з штрафом −5 до влучання заради +10 до шкоди. Крім того, після критичного удару або вбивства можна атакувати бонусною дією.",
+    "tags": [
+      "feat",
+      "риса",
+      "great weapon master",
+      "важка зброя",
+      "heavy",
+      "−5 / +10"
+    ],
+    "source": "BG3 Wiki",
+    "sourceUrl": "https://bg3.wiki/wiki/Great_Weapon_Master",
+    "gameVersion": "Patch 8"
+  },
+  {
+    "id": "feat-sharpshooter",
+    "category": "feats",
+    "title": "Sharpshooter",
+    "content": "Риса Sharpshooter. Дозволяє атакувати з дальнобійної зброї зі штрафом −5 до влучання заради +10 до шкоди.",
+    "tags": [
+      "feat",
+      "риса",
+      "sharpshooter",
+      "дальнобійна",
+      "ranged",
+      "−5 / +10"
+    ],
+    "source": "BG3 Wiki",
+    "sourceUrl": "https://bg3.wiki/wiki/Sharpshooter",
+    "gameVersion": "Patch 8"
+  },
+  {
+    "id": "feat-tough",
+    "category": "feats",
+    "title": "Tough",
+    "content": "Риса Tough. Збільшує максимальне здоров'я на 2 за кожен рівень персонажа.",
+    "tags": [
+      "feat",
+      "риса",
+      "tough",
+      "здоров'я",
+      "hp"
+    ],
+    "source": "BG3 Wiki",
+    "sourceUrl": "https://bg3.wiki/wiki/Tough",
+    "gameVersion": "Patch 8"
+  },
+  {
+    "id": "feat-alert",
+    "category": "feats",
+    "title": "Alert",
+    "content": "Риса Alert. Додає +5 до ініціативи, тому персонаж ходить раніше.",
+    "tags": [
+      "feat",
+      "риса",
+      "alert",
+      "ініціатива",
+      "+5"
+    ],
+    "source": "BG3 Wiki",
+    "sourceUrl": "https://bg3.wiki/wiki/Alert",
+    "gameVersion": "Patch 8"
+  },
+  {
+    "id": "feat-lucky",
+    "category": "feats",
+    "title": "Lucky",
+    "content": "Риса Lucky. Дає очки удачі, які відновлюються після довгого відпочинку й дозволяють перекинути кидок.",
+    "tags": [
+      "feat",
+      "риса",
+      "lucky",
+      "удача",
+      "перекидання"
+    ],
+    "source": "BG3 Wiki",
+    "sourceUrl": "https://bg3.wiki/wiki/Lucky",
+    "gameVersion": "Patch 8"
+  },
+  {
+    "id": "feat-war-caster",
+    "category": "feats",
+    "title": "War Caster",
+    "content": "Риса War Caster. Дає перевагу на рятівні кидки для підтримання концентрації закляття.",
+    "tags": [
+      "feat",
+      "риса",
+      "war caster",
+      "концентрація",
+      "перевага"
+    ],
+    "source": "BG3 Wiki",
+    "sourceUrl": "https://bg3.wiki/wiki/War_Caster",
+    "gameVersion": "Patch 8"
+  },
+  {
+    "id": "features-barbarian",
+    "category": "class-features",
+    "title": "Особливості класу Варвар за рівнями",
+    "content": "Варвар отримує Rage (Лють) з першого рівня: бонус до шкоди +2 на рівнях 1–8 та +3 на рівнях 9–12. На 5 рівні з'являється Extra Attack.",
+    "tags": [
+      "barbarian",
+      "варвар",
+      "rage",
+      "особливості класу",
+      "рівень"
+    ],
+    "source": "BG3 Wiki",
+    "sourceUrl": "https://bg3.wiki/wiki/Barbarian",
+    "gameVersion": "Patch 8"
+  },
+  {
+    "id": "features-bard",
+    "category": "class-features",
+    "title": "Особливості класу Бард за рівнями",
+    "content": "Бард із першого рівня має Bardic Inspiration: кубик натхнення d6, який зростає до d8 на 5 рівні та d10 на 10 рівні.",
+    "tags": [
+      "bard",
+      "бард",
+      "bardic inspiration",
+      "особливості класу",
+      "рівень"
+    ],
+    "source": "BG3 Wiki",
+    "sourceUrl": "https://bg3.wiki/wiki/Bard",
+    "gameVersion": "Patch 8"
+  },
+  {
+    "id": "features-cleric",
+    "category": "class-features",
+    "title": "Особливості класу Жрець за рівнями",
+    "content": "Жрець обирає домен на першому рівні, а на 2 рівні отримує Channel Divinity.",
+    "tags": [
+      "cleric",
+      "жрець",
+      "channel divinity",
+      "особливості класу",
+      "рівень"
+    ],
+    "source": "BG3 Wiki",
+    "sourceUrl": "https://bg3.wiki/wiki/Cleric",
+    "gameVersion": "Patch 8"
+  },
+  {
+    "id": "features-druid",
+    "category": "class-features",
+    "title": "Особливості класу Друїд за рівнями",
+    "content": "Друїд на 2 рівні отримує Wild Shape — перетворення на тварину.",
+    "tags": [
+      "druid",
+      "друїд",
+      "wild shape",
+      "особливості класу",
+      "рівень"
+    ],
+    "source": "BG3 Wiki",
+    "sourceUrl": "https://bg3.wiki/wiki/Druid",
+    "gameVersion": "Patch 8"
+  },
+  {
+    "id": "features-fighter",
+    "category": "class-features",
+    "title": "Особливості класу Воїн за рівнями",
+    "content": "Воїн з першого рівня має Second Wind, а на 2 рівні — Action Surge. Extra Attack відкривається на 5 рівні, а друга Extra Attack — на 11 рівні.",
+    "tags": [
+      "fighter",
+      "воїн",
+      "second wind і action surge",
+      "особливості класу",
+      "рівень"
+    ],
+    "source": "BG3 Wiki",
+    "sourceUrl": "https://bg3.wiki/wiki/Fighter",
+    "gameVersion": "Patch 8"
+  },
+  {
+    "id": "features-monk",
+    "category": "class-features",
+    "title": "Особливості класу Монах за рівнями",
+    "content": "Монах на 2 рівні отримує Ki, який витрачається на Flurry of Blows та Step of the Wind. На 5 рівні з'являється Extra Attack.",
+    "tags": [
+      "monk",
+      "монах",
+      "ki",
+      "особливості класу",
+      "рівень"
+    ],
+    "source": "BG3 Wiki",
+    "sourceUrl": "https://bg3.wiki/wiki/Monk",
+    "gameVersion": "Patch 8"
+  },
+  {
+    "id": "features-paladin",
+    "category": "class-features",
+    "title": "Особливості класу Паладин за рівнями",
+    "content": "Паладин з першого рівня має Lay on Hands із запасом лікування 5 × рівень, а на 2 рівні отримує Divine Smite. Extra Attack відкривається на 5 рівні.",
+    "tags": [
+      "paladin",
+      "паладин",
+      "lay on hands і divine smite",
+      "особливості класу",
+      "рівень"
+    ],
+    "source": "BG3 Wiki",
+    "sourceUrl": "https://bg3.wiki/wiki/Paladin",
+    "gameVersion": "Patch 8"
+  },
+  {
+    "id": "features-ranger",
+    "category": "class-features",
+    "title": "Особливості класу Слідопит за рівнями",
+    "content": "Слідопит із першого рівня має Favoured Enemy, а на 5 рівні отримує Extra Attack.",
+    "tags": [
+      "ranger",
+      "слідопит",
+      "favoured enemy і extra attack",
+      "особливості класу",
+      "рівень"
+    ],
+    "source": "BG3 Wiki",
+    "sourceUrl": "https://bg3.wiki/wiki/Ranger",
+    "gameVersion": "Patch 8"
+  },
+  {
+    "id": "features-rogue",
+    "category": "class-features",
+    "title": "Особливості класу Плут за рівнями",
+    "content": "Плут з першого рівня має Sneak Attack та Expertise, а на 2 рівні отримує Cunning Action, який дозволяє бонусною дією виконувати Dash, Disengage і Hide.",
+    "tags": [
+      "rogue",
+      "плут",
+      "sneak attack, expertise і cunning action",
+      "особливості класу",
+      "рівень"
+    ],
+    "source": "BG3 Wiki",
+    "sourceUrl": "https://bg3.wiki/wiki/Rogue",
+    "gameVersion": "Patch 8"
+  },
+  {
+    "id": "features-sorcerer",
+    "category": "class-features",
+    "title": "Особливості класу Чародій за рівнями",
+    "content": "Чародій на 2 рівні отримує очки чародійства (Sorcery Points), а на 3 рівні — Metamagic.",
+    "tags": [
+      "sorcerer",
+      "чародій",
+      "sorcery points і metamagic",
+      "особливості класу",
+      "рівень"
+    ],
+    "source": "BG3 Wiki",
+    "sourceUrl": "https://bg3.wiki/wiki/Sorcerer",
+    "gameVersion": "Patch 8"
+  },
+  {
+    "id": "features-warlock",
+    "category": "class-features",
+    "title": "Особливості класу Чаклун за рівнями",
+    "content": "Чаклун на 2 рівні отримує Eldritch Invocations, а на 3 рівні — Pact Boon.",
+    "tags": [
+      "warlock",
+      "чаклун",
+      "eldritch invocations і pact boon",
+      "особливості класу",
+      "рівень"
+    ],
+    "source": "BG3 Wiki",
+    "sourceUrl": "https://bg3.wiki/wiki/Warlock",
+    "gameVersion": "Patch 8"
+  },
+  {
+    "id": "features-wizard",
+    "category": "class-features",
+    "title": "Особливості класу Чарівник за рівнями",
+    "content": "Чарівник має Arcane Recovery, яка дозволяє поза боєм відновити частину комірок заклять. Закляття він записує в книгу заклять.",
+    "tags": [
+      "wizard",
+      "чарівник",
+      "arcane recovery",
+      "особливості класу",
+      "рівень"
+    ],
+    "source": "BG3 Wiki",
+    "sourceUrl": "https://bg3.wiki/wiki/Wizard",
+    "gameVersion": "Patch 8"
+  },
+  {
+    "id": "hit-die-d12",
+    "category": "class-features",
+    "title": "Кубик здоров'я d12",
+    "content": "Кубик здоров'я d12 мають: Варвар. Чим більший кубик, тим більше здоров'я клас отримує за рівень.",
+    "tags": [
+      "кубик здоров'я",
+      "hit die",
+      "d12",
+      "barbarian"
+    ],
+    "source": "BG3 Wiki",
+    "sourceUrl": "https://bg3.wiki/wiki/Hit_points",
+    "gameVersion": "Patch 8"
+  },
+  {
+    "id": "hit-die-d10",
+    "category": "class-features",
+    "title": "Кубик здоров'я d10",
+    "content": "Кубик здоров'я d10 мають: Воїн, Паладин і Слідопит. Чим більший кубик, тим більше здоров'я клас отримує за рівень.",
+    "tags": [
+      "кубик здоров'я",
+      "hit die",
+      "d10",
+      "fighter",
+      "paladin",
+      "ranger"
+    ],
+    "source": "BG3 Wiki",
+    "sourceUrl": "https://bg3.wiki/wiki/Hit_points",
+    "gameVersion": "Patch 8"
+  },
+  {
+    "id": "hit-die-d8",
+    "category": "class-features",
+    "title": "Кубик здоров'я d8",
+    "content": "Кубик здоров'я d8 мають: Бард, Жрець, Друїд, Монах, Плут і Чаклун. Чим більший кубик, тим більше здоров'я клас отримує за рівень.",
+    "tags": [
+      "кубик здоров'я",
+      "hit die",
+      "d8",
+      "bard",
+      "cleric",
+      "druid",
+      "monk",
+      "rogue",
+      "warlock"
+    ],
+    "source": "BG3 Wiki",
+    "sourceUrl": "https://bg3.wiki/wiki/Hit_points",
+    "gameVersion": "Patch 8"
+  },
+  {
+    "id": "hit-die-d6",
+    "category": "class-features",
+    "title": "Кубик здоров'я d6",
+    "content": "Кубик здоров'я d6 мають: Чародій і Чарівник. Чим більший кубик, тим більше здоров'я клас отримує за рівень.",
+    "tags": [
+      "кубик здоров'я",
+      "hit die",
+      "d6",
+      "sorcerer",
+      "wizard"
+    ],
+    "source": "BG3 Wiki",
+    "sourceUrl": "https://bg3.wiki/wiki/Hit_points",
+    "gameVersion": "Patch 8"
+  },
+  {
+    "id": "spell-magic-missile",
+    "category": "spells",
+    "title": "Magic Missile (Чарівні стріли)",
+    "content": "Закляття 1 рівня. Створює три стріли, кожна завдає 1d4+1 силової шкоди та завжди влучає.",
+    "tags": [
+      "закляття",
+      "spell",
+      "magic missile",
+      "силова шкода",
+      "force"
+    ],
+    "source": "BG3 Wiki",
+    "sourceUrl": "https://bg3.wiki/wiki/Magic_Missile",
+    "gameVersion": "Patch 8"
+  },
+  {
+    "id": "spell-fireball",
+    "category": "spells",
+    "title": "Fireball (Вогняна куля)",
+    "content": "Закляття 3 рівня. Вибухає в області й завдає 8d6 вогняної шкоди; успішний рятівний кидок Спритності зменшує шкоду вдвічі.",
+    "tags": [
+      "закляття",
+      "spell",
+      "fireball",
+      "вогонь",
+      "fire",
+      "спритність"
+    ],
+    "source": "BG3 Wiki",
+    "sourceUrl": "https://bg3.wiki/wiki/Fireball",
+    "gameVersion": "Patch 8"
+  },
+  {
+    "id": "spell-healing-word",
+    "category": "spells",
+    "title": "Healing Word (Цілюще слово)",
+    "content": "Закляття 1 рівня, бонусна дія. Лікує союзника на 1d4 плюс модифікатор характеристики заклинання на відстані.",
+    "tags": [
+      "закляття",
+      "spell",
+      "healing word",
+      "лікування",
+      "бонусна дія"
+    ],
+    "source": "BG3 Wiki",
+    "sourceUrl": "https://bg3.wiki/wiki/Healing_Word",
+    "gameVersion": "Patch 8"
+  },
+  {
+    "id": "spell-cure-wounds",
+    "category": "spells",
+    "title": "Cure Wounds (Лікування ран)",
+    "content": "Закляття 1 рівня, дія. Лікує союзника дотиком на 1d8 плюс модифікатор характеристики заклинання.",
+    "tags": [
+      "закляття",
+      "spell",
+      "cure wounds",
+      "лікування",
+      "дотик"
+    ],
+    "source": "BG3 Wiki",
+    "sourceUrl": "https://bg3.wiki/wiki/Cure_Wounds",
+    "gameVersion": "Patch 8"
+  },
+  {
+    "id": "spell-misty-step",
+    "category": "spells",
+    "title": "Misty Step (Туманний крок)",
+    "content": "Закляття 2 рівня, бонусна дія. Телепортує персонажа на коротку відстань до 18 м.",
+    "tags": [
+      "закляття",
+      "spell",
+      "misty step",
+      "телепорт",
+      "бонусна дія"
+    ],
+    "source": "BG3 Wiki",
+    "sourceUrl": "https://bg3.wiki/wiki/Misty_Step",
+    "gameVersion": "Patch 8"
+  },
+  {
+    "id": "spell-shield",
+    "category": "spells",
+    "title": "Shield (Щит)",
+    "content": "Закляття 1 рівня, реакція. Збільшує клас броні на 5 до початку наступного ходу.",
+    "tags": [
+      "закляття",
+      "spell",
+      "shield",
+      "реакція",
+      "клас броні"
+    ],
+    "source": "BG3 Wiki",
+    "sourceUrl": "https://bg3.wiki/wiki/Shield",
+    "gameVersion": "Patch 8"
+  },
+  {
+    "id": "spell-counterspell",
+    "category": "spells",
+    "title": "Counterspell (Контрзаклинання)",
+    "content": "Закляття 3 рівня, реакція. Дозволяє зірвати закляття, яке створює ворог поблизу.",
+    "tags": [
+      "закляття",
+      "spell",
+      "counterspell",
+      "реакція",
+      "контрзаклинання"
+    ],
+    "source": "BG3 Wiki",
+    "sourceUrl": "https://bg3.wiki/wiki/Counterspell",
+    "gameVersion": "Patch 8"
+  },
+  {
+    "id": "spell-bless",
+    "category": "spells",
+    "title": "Bless (Благословення)",
+    "content": "Закляття 1 рівня, потребує концентрації. Благословляє до трьох цілей: вони додають 1d4 до кидків атаки та рятівних кидків.",
+    "tags": [
+      "закляття",
+      "spell",
+      "bless",
+      "концентрація",
+      "благословення"
+    ],
+    "source": "BG3 Wiki",
+    "sourceUrl": "https://bg3.wiki/wiki/Bless",
+    "gameVersion": "Patch 8"
+  },
+  {
+    "id": "spell-eldritch-blast",
+    "category": "spells",
+    "title": "Eldritch Blast (Містичний промінь)",
+    "content": "Заговір Чаклуна. Завдає 1d10 силової шкоди; на 5 та 11 рівнях з'являються додаткові промені.",
+    "tags": [
+      "закляття",
+      "spell",
+      "eldritch blast",
+      "заговір",
+      "чаклун",
+      "силова шкода"
+    ],
+    "source": "BG3 Wiki",
+    "sourceUrl": "https://bg3.wiki/wiki/Eldritch_Blast",
+    "gameVersion": "Patch 8"
+  },
+  {
+    "id": "spell-fire-bolt",
+    "category": "spells",
+    "title": "Fire Bolt (Вогняна стріла)",
+    "content": "Заговір. Дальня атака закляттям завдає 1d10 вогняної шкоди.",
+    "tags": [
+      "закляття",
+      "spell",
+      "fire bolt",
+      "заговір",
+      "вогонь"
+    ],
+    "source": "BG3 Wiki",
+    "sourceUrl": "https://bg3.wiki/wiki/Fire_Bolt",
+    "gameVersion": "Patch 8"
+  },
+  {
+    "id": "armor-light",
+    "category": "armor",
+    "title": "Легка броня",
+    "content": "Легка броня додає до класу броні повний модифікатор Спритності.",
+    "tags": [
+      "легка броня",
+      "light armour",
+      "спритність",
+      "клас броні"
+    ],
+    "source": "BG3 Wiki",
+    "sourceUrl": "https://bg3.wiki/wiki/Armour",
+    "gameVersion": "Patch 8"
+  },
+  {
+    "id": "armor-medium",
+    "category": "armor",
+    "title": "Середня броня",
+    "content": "Середня броня додає до класу броні модифікатор Спритності, але не більше +2.",
+    "tags": [
+      "середня броня",
+      "medium armour",
+      "спритність"
+    ],
+    "source": "BG3 Wiki",
+    "sourceUrl": "https://bg3.wiki/wiki/Armour",
+    "gameVersion": "Patch 8"
+  },
+  {
+    "id": "armor-heavy",
+    "category": "armor",
+    "title": "Важка броня",
+    "content": "Важка броня не додає до класу броні модифікатор Спритності, зате дає найвищий базовий клас броні.",
+    "tags": [
+      "важка броня",
+      "heavy armour"
+    ],
+    "source": "BG3 Wiki",
+    "sourceUrl": "https://bg3.wiki/wiki/Armour",
+    "gameVersion": "Patch 8"
+  },
+  {
+    "id": "armor-shield",
+    "category": "armor",
+    "title": "Щит",
+    "content": "Щит додає 2 до класу броні, але займає одну руку, тому його не можна поєднувати з дворучною зброєю.",
+    "tags": [
+      "щит",
+      "shield",
+      "клас броні"
+    ],
+    "source": "BG3 Wiki",
+    "sourceUrl": "https://bg3.wiki/wiki/Shield",
+    "gameVersion": "Patch 8"
+  },
+  {
+    "id": "item-rarity",
+    "category": "armor",
+    "title": "Рідкість предметів",
+    "content": "Предмети мають п'ять рівнів рідкості: Common, Uncommon, Rare, Very Rare та Legendary.",
+    "tags": [
+      "рідкість",
+      "rarity",
+      "common",
+      "legendary"
+    ],
+    "source": "BG3 Wiki",
+    "sourceUrl": "https://bg3.wiki/wiki/Rarity",
+    "gameVersion": "Patch 8"
+  }
+]
